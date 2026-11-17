@@ -2,7 +2,7 @@
 
 Grid-friendly compute resources, free for anyone. First made for SF x MIT Hack Day: Energy (8 Nov 2026). Full repo: https://github.com/arhamshah08/energy-hack. Questions: arhams@stanford.edu. Feedback or corrections (also tool creators): https://forms.gle/k1pnQ4dtvfcGkuGK6
 
-Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 95 resources below.
+Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 98 resources below.
 
 ## Ready-made problems (RFQs) for this track
 
@@ -46,13 +46,16 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **GridLAB-D** by PNNL: Distribution system and end-use load simulator from PNNL, including responsive loads and markets. (access: open; tracks: 2,4; id: gridlab-d) https://github.com/gridlab-d/gridlab-d
 - **Vessim** by TU Berlin (DOS group): Co-simulation testbed for computing systems with solar, batteries and grid signals. Built for carbon-aware computing experiments. (access: open; tracks: 3,4; id: vessim) https://github.com/dos-group/vessim
 
-### Tools and software (24)
+### Tools and software (27)
 
+- **Battery Locator: CAISO nodal opportunity scores (browser)** by Dr. Eshan Singh: CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. (access: open; tracks: 3,4,1; id: eshan-battery-locator) https://www.eshansingh.xyz/batterylocator/index.html
+- **Battery Revenue Index (CAISO, browser)** by Dr. Eshan Singh: Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. (access: open; tracks: 3,4; id: eshan-battery-revenue-index) https://www.eshansingh.xyz/batteryindex/index.html
 - **Carbon Aware SDK (Green Software Foundation)** by Green Software Foundation: Web API and CLI that wrap carbon intensity providers and return the best time and location to run a workload. (access: open; tracks: 3,4; id: carbon-aware-sdk) https://github.com/Green-Software-Foundation/carbon-aware-sdk
 - **CitrineOS** by S44 Energy: Open-source charger network management software for OCPP 2.0.1: monitor, control and manage charging stations. Code: github.com/citrineos/citrineos. (access: open; tracks: 3,4; id: lfe-citrineos) https://lfenergy.org/projects/citrineos/
 - **Codibly IEEE 2030.5 Accelerator** by Codibly: Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source. (access: paid; tracks: 3,4; id: codibly-2030-5-accelerator) https://codibly.com/accelerators/ieee-2030-5-accelerator
 - **Coral NPU (Google)** by Google: Open machine learning accelerator core designed for energy-efficient AI at the edge. Hardware design, Apache-2.0. (access: open; tracks: 3,4; id: coral-npu) https://github.com/google-coral/coralnpu
 - **CUPID** by LF Energy; from the Horizon Europe InterSTORE project: Interoperability toolkit that extends IEEE 2030.5 for distributed energy resources and energy management systems. LF Energy stage: Sandbox. Code: github.com/cupid-project. (access: open; tracks: 4; id: lfe-cupid) https://lfenergy.org/projects/cupid/
+- **DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)** by Dr. Eshan Singh: Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. (access: open; tracks: 3,4; id: eshan-dart-monitor) https://www.eshansingh.xyz/DARTspread/index.html
 - **EnergyHub edge DERMS utility integrations**: Commercial DERMS integration gateway, including GE Vernova GridOS. No public API or sandbox. (access: paid; tracks: 3,4; id: energyhub-derms) https://www.energyhub.com/edge-derms-platform/utility-integrations
 - **EPRI Flex MOSAIC**: Framework classifying data center flexibility by response characteristics across workloads, generation, storage and cooling. (access: mixed; tracks: 3,4; id: epri-flex-mosaic) https://dcflex.epri.com/flex-mosaic
 - **EVerest: open-source EV charging software stack (LF Energy)** by PIONIX GmbH, hosted by LF Energy: Charger firmware and software stack implementing OCPP and ISO 15118 for EV charging stations. Apache-2.0. (access: open; tracks: 4; id: everest) https://github.com/EVerest/EVerest

@@ -68,7 +68,7 @@ power fast is the work. More on speed to power: [ideas](../../guides/ideas/READM
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 78 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 83 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -128,6 +128,8 @@ Order inside each table: resources only in this track first, then ones shared wi
 | id | Resource | Access | Kind | Also in track | What it is |
 |---|---|---|---|---|---|
 | `nrel-rev` | [reV (Renewable Energy Potential model, NREL, now NLR)](https://github.com/NREL/reV) | open | simulator |  | Geospatial model of renewable generation potential, supply curves and siting exclusions. |
+| `eshan-site-selection-atlas` | [Site Selection Atlas (California, browser)](https://www.eshansingh.xyz/siting/) | open | tool |  | Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site. |
+| `eshan-battery-locator` | [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | open | tool | 3, 4 | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. |
 | `lfe-covxtreme` | [covXtreme](https://lfenergy.org/projects/covxtreme/) | open | tool | 2 | Statistical modelling of extreme values and how they occur together, for risk from rare severe conditions. LF Energy stage: Sandbox. Code: github.com/covXtreme. |
 | `energyplus` | [EnergyPlus (now under NatLabRockies)](https://github.com/NatLabRockies/EnergyPlus) | open | simulator | 3 | Whole-building energy and HVAC simulation with Python API. Needs facility inputs; not a calibrated data center model out of the box. |
 | `evi-x-toolbox` | [EVI-X toolbox (NREL, now NLR)](https://afdc.energy.gov/evi-x-toolbox) | open | tool | 3 | Models for EV charging demand and infrastructure needs (EVI-Pro family), with web versions. |
@@ -144,7 +146,10 @@ Order inside each table: resources only in this track first, then ones shared wi
 |---|---|---|---|---|
 | `google-earth-engine` | [Google Earth Engine](https://earthengine.google.com/) | registration |  | Cloud catalogue and compute for satellite imagery and geospatial datasets (Landsat, Sentinel, NAIP, land cover, ERA5). Free for non-commercial use after registering a Cloud project; Python and JavaScript APIs. |
 | `nepa-mcp` | [NEPA MCP Toolkit (PermitAI, PNNL)](https://pnnl.github.io/nepa-mcp/) | mixed |  | 23 Model Context Protocol servers that give AI agents federal environmental data for siting, NEPA review and permitting: permitting schedules, protected areas, species and critical habitat, wetlands, flood hazards, soils, air quality, cultural resources, Tribal lands, demographics, brownfields and federal regulations. pip install nepa-mcp; code at github.com/pnnl/nepa-mcp. Census and EPA AQS servers need free API keys. |
+| `eshan-busbar-mapping` | [Busbar Mapping: buildout at California substations (browser)](https://www.eshansingh.xyz/busbarmapping/webapp/) | open | 2 | Maps observed buildout, reported projects and planning allocations at California substations (busbars). |
+| `eshan-california-grid-map` | [California Grid Map: transmission, generation, constraints (browser)](https://www.eshansingh.xyz/transmission/index.html) | open | 2 | Map of California transmission lines, generation, grid constraints and outage windows. |
 | `inframation` | [Inframation (inframation.io): map of the energy buildout (FREE BETA)](https://inframation.io/) | open | 2, 4 | Free while in beta, per https://inframation.io/pricing. Searchable map of planned, under-construction, operating and retired power plants, batteries, data centers, large loads, lines and substations in the US and GB, plus energy RFPs and funding, built from interconnection queues, EIA-860M and permit registers with every record linked to its source. Includes a site finder (land near high-voltage lines and substations, out of the floodplain), free RSS/JSON feeds and a keyless public API at https://api.inframation.io. |
+| `eshan-interconnection-queue` | [Interconnection Queue explorer (CAISO, browser)](https://www.eshansingh.xyz/interconnection/) | open | 2 | Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location. |
 
 ### E. Papers and reports
 

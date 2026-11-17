@@ -10,7 +10,7 @@ through the [feedback form](https://forms.gle/k1pnQ4dtvfcGkuGK6) or email arhams
 
 <!-- BEGIN GENERATED -->
 
-_121 tools. Generated from the catalog by `scripts/build.py`._
+_137 tools. Generated from the catalog by `scripts/build.py`._
 
 ## Try in the browser, no install
 
@@ -21,7 +21,7 @@ _121 tools. Generated from the catalog by `scripts/build.py`._
 | [ED/UC Simulator: economic dispatch and unit commitment (browser)](https://tool.adjiebrotots.com/ed-uc-simulator/) | Adjie Brotosukmono | Free browser tool: draw a network, decide which units run hour by hour and read nodal prices (LMP); PyPSA with the HiGHS solver. Examples include a PJM 5-bus case and solar plus battery. | 2, 3 | Free web tool |
 | [PyPSA California: interactive grid model (browser)](https://www.eshansingh.xyz/PyPSA-CA/app/) | Dr. Eshan Singh | Browser app over a PyPSA optimization model of the California grid: configure demand, generation, storage, transmission and policy, then solve. No install. | 2, 3 | Free web tool |
 
-## Power flow and grid simulation
+## California grid tools in the browser (Dr. Eshan Singh, eshansingh.xyz/tools.html)
 
 | Tool | Built by | What it does | Tracks | License |
 |---|---|---|---|---|
@@ -74,6 +74,27 @@ Open-source energy projects hosted by [LF Energy](https://lfenergy.org/projects/
 | [Utility Rate Plan Exchange (URPX)](https://lfenergy.org/projects/utility-rate-plan-exchange-urpx/) | Flux Tailor with the National Laboratory of the Rockies | Open, machine-readable standard for utility tariffs and rate plans. Apache-2.0. LF Energy stage: Sandbox. Code: github.com/urpx-org. | 3 |
 | [VAREN](https://lfenergy.org/projects/varen/) | LF Energy community | Python library that automates analysis of mobile LiDAR of overhead distribution lines and nearby vegetation. LF Energy stage: Sandbox. Code: github.com/varen-project. | 1, 2 |
 
+| [Site Selection Atlas (California, browser)](https://www.eshansingh.xyz/siting/) | Dr. Eshan Singh | Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site. | 1 | Free web tool |
+| [Interconnection Queue explorer (CAISO, browser)](https://www.eshansingh.xyz/interconnection/) | Dr. Eshan Singh | Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location. | 1, 2 | Free web tool |
+| [Busbar Mapping: buildout at California substations (browser)](https://www.eshansingh.xyz/busbarmapping/webapp/) | Dr. Eshan Singh | Maps observed buildout, reported projects and planning allocations at California substations (busbars). | 2, 1 | Free web tool |
+| [California Grid Map: transmission, generation, constraints (browser)](https://www.eshansingh.xyz/transmission/index.html) | Dr. Eshan Singh | Map of California transmission lines, generation, grid constraints and outage windows. | 1, 2 | Free web tool |
+| [Transmission Project History (California, browser)](https://www.eshansingh.xyz/transmission-history/) | Dr. Eshan Singh | Compares sourced construction costs, completed-project spending and forecast histories for California transmission upgrades. | 2 | Free web tool |
+| [Power Flow Solver: DC optimal dispatch (browser)](https://www.eshansingh.xyz/opf/index.html) | Dr. Eshan Singh | Browser tool: edit a network and solve DC dispatch to inspect line flows, prices, storage and unserved load. California example network. | 2 | Free web tool |
+| [Grid Reliability Lab: weather years and outages (browser)](https://www.eshansingh.xyz/reliability/) | Dr. Eshan Singh | Single-area model that stress-tests weather years and equipment outages and shows supply shortfalls, their timing and uncertainty. | 2 | Free web tool |
+| [Grid Planner: generation, storage and policy scenarios (browser)](https://www.eshansingh.xyz/grid-planner/index.html) | Dr. Eshan Singh | Explore generation, storage and policy choices and their effect on dispatch, cost and emissions, for several regions. | 2 | Free web tool |
+| [Capacity Expansion planner (browser)](https://www.eshansingh.xyz/grid-planner/planner.html) | Dr. Eshan Singh | Finds a resource portfolio that meets an emissions target and shows its costs, constraints and assumptions. | 2 | Free web tool |
+| [Grid Operator: dispatch learning game (browser)](https://www.eshansingh.xyz/grid-dispatch-test/) | Dr. Eshan Singh | Learning game on a California scenario: commit generators, dispatch storage and prepare for the evening ramp. | 3 | Free web tool |
+| [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | Dr. Eshan Singh | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. | 3, 4, 1 | Free web tool |
+| [Battery Revenue Index (CAISO, browser)](https://www.eshansingh.xyz/batteryindex/index.html) | Dr. Eshan Singh | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. | 3, 4 | Free web tool |
+| [DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)](https://www.eshansingh.xyz/DARTspread/index.html) | Dr. Eshan Singh | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. | 3, 4 | Free web tool |
+| [California's True Demand: reported load plus rooftop solar (browser)](https://www.eshansingh.xyz/btmsolar/) | Dr. Eshan Singh | Compares reported CAISO grid demand with modeled behind-the-meter rooftop solar in the CAISO service area. | 3 | Free web tool |
+| [Power Plant Census (California, browser)](https://www.eshansingh.xyz/cleanenergy/) | Dr. Eshan Singh | Follows named California generators over time with operating and market-stress indicators. | 2 | Free web tool |
+| [California's Path to 100% Clean Energy: daily CAISO dashboard](https://www.eshansingh.xyz/GridUtilization/california_clean_energy_progress.html) | Dr. Eshan Singh | Daily CAISO metrics for 2020 to 2025: clean energy share, curtailment, gas generation, battery discharge, net load, LMPs, negative-price hours and ancillary service prices. Sources stated: CAISO OASIS, EIA-930, CEC import mix. No download offered. | 3 | Free web tool |
+
+## Power flow and grid simulation
+
+| Tool | Built by | What it does | Tracks | License |
+|---|---|---|---|---|
 | [pandapower](https://github.com/e2nIEE/pandapower) | Fraunhofer IEE and University of Kassel | Python power flow and optimal power flow on pandas tables, with standard test networks. | 2 | See repo |
 | [MATPOWER](https://github.com/MATPOWER/matpower) | MATPOWER team (Ray Zimmerman) | MATLAB/Octave power flow and OPF package. Its case format is used by most grid benchmarks. | - | See repo |
 | [PowerModels.jl](https://github.com/lanl-ansi/PowerModels.jl) | Los Alamos National Laboratory | Julia package for steady-state power network optimization with many formulations. | - | See repo |

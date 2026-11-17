@@ -2,7 +2,7 @@
 
 Grid-friendly compute resources, free for anyone. First made for SF x MIT Hack Day: Energy (8 Nov 2026). Full repo: https://github.com/arhamshah08/energy-hack. Questions: arhams@stanford.edu. Feedback or corrections (also tool creators): https://forms.gle/k1pnQ4dtvfcGkuGK6
 
-Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 78 resources below.
+Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 83 resources below.
 
 ## Ready-made problems (RFQs) for this track
 
@@ -72,15 +72,20 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **reV (Renewable Energy Potential model, NREL, now NLR)** by NREL (now NLR): Geospatial model of renewable generation potential, supply curves and siting exclusions. (access: open; tracks: 1; id: nrel-rev) https://github.com/NREL/reV
 - **System Advisor Model (SAM, NREL, now NLR)** by NREL (now NLR): Performance and financial models for solar, wind, storage and other systems. Python access through PySAM. (access: open; tracks: 1,3; id: nrel-sam) https://sam.nlr.gov/
 
-### Tools and software (8)
+### Tools and software (13)
 
+- **Battery Locator: CAISO nodal opportunity scores (browser)** by Dr. Eshan Singh: CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. (access: open; tracks: 3,4,1; id: eshan-battery-locator) https://www.eshansingh.xyz/batterylocator/index.html
+- **Busbar Mapping: buildout at California substations (browser)** by Dr. Eshan Singh: Maps observed buildout, reported projects and planning allocations at California substations (busbars). (access: open; tracks: 2,1; id: eshan-busbar-mapping) https://www.eshansingh.xyz/busbarmapping/webapp/
+- **California Grid Map: transmission, generation, constraints (browser)** by Dr. Eshan Singh: Map of California transmission lines, generation, grid constraints and outage windows. (access: open; tracks: 1,2; id: eshan-california-grid-map) https://www.eshansingh.xyz/transmission/index.html
 - **covXtreme** by Shell: Statistical modelling of extreme values and how they occur together, for risk from rare severe conditions. LF Energy stage: Sandbox. Code: github.com/covXtreme. (access: open; tracks: 1,2; id: lfe-covxtreme) https://lfenergy.org/projects/covxtreme/
 - **EVI-X toolbox (NREL, now NLR)** by NREL (now NLR): Models for EV charging demand and infrastructure needs (EVI-Pro family), with web versions. (access: open; tracks: 1,3; id: evi-x-toolbox) https://afdc.energy.gov/evi-x-toolbox
 - **Google Earth Engine**: Cloud catalogue and compute for satellite imagery and geospatial datasets (Landsat, Sentinel, NAIP, land cover, ERA5). Free for non-commercial use after registering a Cloud project; Python and JavaScript APIs. (access: registration; tracks: 1; id: google-earth-engine) https://earthengine.google.com/
 - **GridVantage** by LF Energy community: Agent-based grid modelling with resilience metrics to help operators prepare for and recover from extreme weather. LF Energy stage: Sandbox. Code: github.com/grid-vantage. (access: open; tracks: 1,2; id: lfe-grid-vantage) https://lfenergy.org/projects/grid-vantage/
 - **Inframation (inframation.io): map of the energy buildout (FREE BETA)** by Compass International: Free while in beta, per https://inframation.io/pricing. Searchable map of planned, under-construction, operating and retired power plants, batteries, data centers, large loads, lines and substations in the US and GB, plus energy RFPs and funding, built from interconnection queues, EIA-860M and permit registers with every record linked to its source. Includes a site finder (land near high-voltage lines and substations, out of the floodplain), free RSS/JSON feeds and a keyless public API at https://api.inframation.io. (access: open; tracks: 1,2,4; id: inframation) https://inframation.io/
+- **Interconnection Queue explorer (CAISO, browser)** by Dr. Eshan Singh: Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location. (access: open; tracks: 1,2; id: eshan-interconnection-queue) https://www.eshansingh.xyz/interconnection/
 - **NEPA MCP Toolkit (PermitAI, PNNL)** by Pacific Northwest National Laboratory (PNNL): 23 Model Context Protocol servers that give AI agents federal environmental data for siting, NEPA review and permitting: permitting schedules, protected areas, species and critical habitat, wetlands, flood hazards, soils, air quality, cultural resources, Tribal lands, demographics, brownfields and federal regulations. pip install nepa-mcp; code at github.com/pnnl/nepa-mcp. Census and EPA AQS servers need free API keys. (access: mixed; tracks: 1; id: nepa-mcp) https://pnnl.github.io/nepa-mcp/
 - **NVIDIA Omniverse DSX Blueprint: digital twins of AI data centers** by NVIDIA: Developer blueprint for OpenUSD digital twins of gigawatt-scale AI data centers: 50-acre reference site geometry, electrical loading and thermal (CFD) simulation, web viewer. DSX Flex matches facility demand to real-time grid conditions. Needs NVIDIA software and GPUs; NVIDIA says it is not turn-key for production. (access: mixed; tracks: 1,2,3; id: nvidia-omniverse-dsx) https://docs.omniverse.nvidia.com/dsx/latest/overview.html
+- **Site Selection Atlas (California, browser)** by Dr. Eshan Singh: Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site. (access: open; tracks: 1; id: eshan-site-selection-atlas) https://www.eshansingh.xyz/siting/
 - **VAREN** by LF Energy community: Python library that automates analysis of mobile LiDAR of overhead distribution lines and nearby vegetation. LF Energy stage: Sandbox. Code: github.com/varen-project. (access: open; tracks: 1,2; id: lfe-varen) https://lfenergy.org/projects/varen/
 
 ### Papers and reports (12)

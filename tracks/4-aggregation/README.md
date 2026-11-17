@@ -57,7 +57,7 @@ delivered, and meet market or program rules.
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 95 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 98 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -94,6 +94,8 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `qualitylogic-evse-test-system` | [EVSE Test System (QualityLogic)](https://github.com/QualityLogic/evse-test-system) | open | tool |  | Modified EVerest stack for testing EV interoperability over DIN 70121 and ISO 15118-2, AC and DC: 20 conformance scenarios from CharIN and ChargeX specs, web dashboard, REST API, PCAP capture and software-in-the-loop mode without hardware. |
 | `acnportal` | [acnportal / ACN-Sim (Caltech)](https://github.com/zach401/acnportal) | open | simulator | 3 | Simulator for scheduling many EV chargers under site capacity limits, plus a client for ACN-Data. BSD-3. |
 | `andes` | [ANDES: power system transient dynamics in Python (CURENT)](https://github.com/CURENT/andes) | open | simulator | 2 | Python library for phasor-domain transient stability simulation with symbolic model definitions, including inverter-based resource models. See the repo for license. |
+| `eshan-battery-locator` | [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | open | tool | 3, 1 | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. |
+| `eshan-battery-revenue-index` | [Battery Revenue Index (CAISO, browser)](https://www.eshansingh.xyz/batteryindex/index.html) | open | tool | 3 | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. |
 | `carbon-aware-sdk` | [Carbon Aware SDK (Green Software Foundation)](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | open | tool | 3 | Web API and CLI that wrap carbon intensity providers and return the best time and location to run a workload. |
 | `lfe-citrineos` | [CitrineOS](https://lfenergy.org/projects/citrineos/) | open | tool | 3 | Open-source charger network management software for OCPP 2.0.1: monitor, control and manage charging stations. Code: github.com/citrineos/citrineos. |
 | `flex-pse` | [flex-pse: industrial energy flexibility optimization (Stanford)](https://github.com/flex-pse/flex-pse) | open | tool | 3 | Stanford open-source Pyomo/IDAES toolbox: model a facility as a time-discretized optimization, fit it from plant data, and schedule it against real electricity tariffs and demand response signals. pip install flex-pse. Apache-2.0. Community Slack: https://join.slack.com/t/flex-pse/shared_invite/zt-4b2va6ztg-K74JiAdHsmqY2CoGjbOmIQ |
@@ -115,6 +117,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `everest` | [EVerest: open-source EV charging software stack (LF Energy)](https://github.com/EVerest/EVerest) | open |  | Charger firmware and software stack implementing OCPP and ISO 15118 for EV charging stations. Apache-2.0. |
 | `codibly-2030-5-accelerator` | [Codibly IEEE 2030.5 Accelerator](https://codibly.com/accelerators/ieee-2030-5-accelerator) | paid | 3 | Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source. |
 | `coral-npu` | [Coral NPU (Google)](https://github.com/google-coral/coralnpu) | open | 3 | Open machine learning accelerator core designed for energy-efficient AI at the edge. Hardware design, Apache-2.0. |
+| `eshan-dart-monitor` | [DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)](https://www.eshansingh.xyz/DARTspread/index.html) | open | 3 | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. |
 | `energyhub-derms` | [EnergyHub edge DERMS utility integrations](https://www.energyhub.com/edge-derms-platform/utility-integrations) | paid | 3 | Commercial DERMS integration gateway, including GE Vernova GridOS. No public API or sandbox. |
 | `epri-flex-mosaic` | [EPRI Flex MOSAIC](https://dcflex.epri.com/flex-mosaic) | mixed | 3 | Framework classifying data center flexibility by response characteristics across workloads, generation, storage and cooling. |
 | `inframation` | [Inframation (inframation.io): map of the energy buildout (FREE BETA)](https://inframation.io/) | open | 1, 2 | Free while in beta, per https://inframation.io/pricing. Searchable map of planned, under-construction, operating and retired power plants, batteries, data centers, large loads, lines and substations in the US and GB, plus energy RFPs and funding, built from interconnection queues, EIA-860M and permit registers with every record linked to its source. Includes a site finder (land near high-voltage lines and substations, out of the floodplain), free RSS/JSON feeds and a keyless public API at https://api.inframation.io. |

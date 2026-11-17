@@ -206,7 +206,7 @@ through the [feedback form](https://forms.gle/k1pnQ4dtvfcGkuGK6) or email arhams
 
 <!-- BEGIN GENERATED -->
 
-_121 tools. Generated from the catalog by `scripts/build.py`._
+_137 tools. Generated from the catalog by `scripts/build.py`._
 
 ## Try in the browser, no install
 
@@ -217,7 +217,7 @@ _121 tools. Generated from the catalog by `scripts/build.py`._
 | [ED/UC Simulator: economic dispatch and unit commitment (browser)](https://tool.adjiebrotots.com/ed-uc-simulator/) | Adjie Brotosukmono | Free browser tool: draw a network, decide which units run hour by hour and read nodal prices (LMP); PyPSA with the HiGHS solver. Examples include a PJM 5-bus case and solar plus battery. | 2, 3 | Free web tool |
 | [PyPSA California: interactive grid model (browser)](https://www.eshansingh.xyz/PyPSA-CA/app/) | Dr. Eshan Singh | Browser app over a PyPSA optimization model of the California grid: configure demand, generation, storage, transmission and policy, then solve. No install. | 2, 3 | Free web tool |
 
-## Power flow and grid simulation
+## California grid tools in the browser (Dr. Eshan Singh, eshansingh.xyz/tools.html)
 
 | Tool | Built by | What it does | Tracks | License |
 |---|---|---|---|---|
@@ -270,6 +270,27 @@ Open-source energy projects hosted by [LF Energy](https://lfenergy.org/projects/
 | [Utility Rate Plan Exchange (URPX)](https://lfenergy.org/projects/utility-rate-plan-exchange-urpx/) | Flux Tailor with the National Laboratory of the Rockies | Open, machine-readable standard for utility tariffs and rate plans. Apache-2.0. LF Energy stage: Sandbox. Code: github.com/urpx-org. | 3 |
 | [VAREN](https://lfenergy.org/projects/varen/) | LF Energy community | Python library that automates analysis of mobile LiDAR of overhead distribution lines and nearby vegetation. LF Energy stage: Sandbox. Code: github.com/varen-project. | 1, 2 |
 
+| [Site Selection Atlas (California, browser)](https://www.eshansingh.xyz/siting/) | Dr. Eshan Singh | Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site. | 1 | Free web tool |
+| [Interconnection Queue explorer (CAISO, browser)](https://www.eshansingh.xyz/interconnection/) | Dr. Eshan Singh | Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location. | 1, 2 | Free web tool |
+| [Busbar Mapping: buildout at California substations (browser)](https://www.eshansingh.xyz/busbarmapping/webapp/) | Dr. Eshan Singh | Maps observed buildout, reported projects and planning allocations at California substations (busbars). | 2, 1 | Free web tool |
+| [California Grid Map: transmission, generation, constraints (browser)](https://www.eshansingh.xyz/transmission/index.html) | Dr. Eshan Singh | Map of California transmission lines, generation, grid constraints and outage windows. | 1, 2 | Free web tool |
+| [Transmission Project History (California, browser)](https://www.eshansingh.xyz/transmission-history/) | Dr. Eshan Singh | Compares sourced construction costs, completed-project spending and forecast histories for California transmission upgrades. | 2 | Free web tool |
+| [Power Flow Solver: DC optimal dispatch (browser)](https://www.eshansingh.xyz/opf/index.html) | Dr. Eshan Singh | Browser tool: edit a network and solve DC dispatch to inspect line flows, prices, storage and unserved load. California example network. | 2 | Free web tool |
+| [Grid Reliability Lab: weather years and outages (browser)](https://www.eshansingh.xyz/reliability/) | Dr. Eshan Singh | Single-area model that stress-tests weather years and equipment outages and shows supply shortfalls, their timing and uncertainty. | 2 | Free web tool |
+| [Grid Planner: generation, storage and policy scenarios (browser)](https://www.eshansingh.xyz/grid-planner/index.html) | Dr. Eshan Singh | Explore generation, storage and policy choices and their effect on dispatch, cost and emissions, for several regions. | 2 | Free web tool |
+| [Capacity Expansion planner (browser)](https://www.eshansingh.xyz/grid-planner/planner.html) | Dr. Eshan Singh | Finds a resource portfolio that meets an emissions target and shows its costs, constraints and assumptions. | 2 | Free web tool |
+| [Grid Operator: dispatch learning game (browser)](https://www.eshansingh.xyz/grid-dispatch-test/) | Dr. Eshan Singh | Learning game on a California scenario: commit generators, dispatch storage and prepare for the evening ramp. | 3 | Free web tool |
+| [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | Dr. Eshan Singh | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. | 3, 4, 1 | Free web tool |
+| [Battery Revenue Index (CAISO, browser)](https://www.eshansingh.xyz/batteryindex/index.html) | Dr. Eshan Singh | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. | 3, 4 | Free web tool |
+| [DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)](https://www.eshansingh.xyz/DARTspread/index.html) | Dr. Eshan Singh | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. | 3, 4 | Free web tool |
+| [California's True Demand: reported load plus rooftop solar (browser)](https://www.eshansingh.xyz/btmsolar/) | Dr. Eshan Singh | Compares reported CAISO grid demand with modeled behind-the-meter rooftop solar in the CAISO service area. | 3 | Free web tool |
+| [Power Plant Census (California, browser)](https://www.eshansingh.xyz/cleanenergy/) | Dr. Eshan Singh | Follows named California generators over time with operating and market-stress indicators. | 2 | Free web tool |
+| [California's Path to 100% Clean Energy: daily CAISO dashboard](https://www.eshansingh.xyz/GridUtilization/california_clean_energy_progress.html) | Dr. Eshan Singh | Daily CAISO metrics for 2020 to 2025: clean energy share, curtailment, gas generation, battery discharge, net load, LMPs, negative-price hours and ancillary service prices. Sources stated: CAISO OASIS, EIA-930, CEC import mix. No download offered. | 3 | Free web tool |
+
+## Power flow and grid simulation
+
+| Tool | Built by | What it does | Tracks | License |
+|---|---|---|---|---|
 | [pandapower](https://github.com/e2nIEE/pandapower) | Fraunhofer IEE and University of Kassel | Python power flow and optimal power flow on pandas tables, with standard test networks. | 2 | See repo |
 | [MATPOWER](https://github.com/MATPOWER/matpower) | MATPOWER team (Ray Zimmerman) | MATLAB/Octave power flow and OPF package. Its case format is used by most grid benchmarks. | - | See repo |
 | [PowerModels.jl](https://github.com/lanl-ansi/PowerModels.jl) | Los Alamos National Laboratory | Julia package for steady-state power network optimization with many formulations. | - | See repo |
@@ -1124,7 +1145,7 @@ power fast is the work. More on speed to power: [ideas](../../guides/ideas/READM
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 78 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 83 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -1184,6 +1205,8 @@ Order inside each table: resources only in this track first, then ones shared wi
 | id | Resource | Access | Kind | Also in track | What it is |
 |---|---|---|---|---|---|
 | `nrel-rev` | [reV (Renewable Energy Potential model, NREL, now NLR)](https://github.com/NREL/reV) | open | simulator |  | Geospatial model of renewable generation potential, supply curves and siting exclusions. |
+| `eshan-site-selection-atlas` | [Site Selection Atlas (California, browser)](https://www.eshansingh.xyz/siting/) | open | tool |  | Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site. |
+| `eshan-battery-locator` | [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | open | tool | 3, 4 | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. |
 | `lfe-covxtreme` | [covXtreme](https://lfenergy.org/projects/covxtreme/) | open | tool | 2 | Statistical modelling of extreme values and how they occur together, for risk from rare severe conditions. LF Energy stage: Sandbox. Code: github.com/covXtreme. |
 | `energyplus` | [EnergyPlus (now under NatLabRockies)](https://github.com/NatLabRockies/EnergyPlus) | open | simulator | 3 | Whole-building energy and HVAC simulation with Python API. Needs facility inputs; not a calibrated data center model out of the box. |
 | `evi-x-toolbox` | [EVI-X toolbox (NREL, now NLR)](https://afdc.energy.gov/evi-x-toolbox) | open | tool | 3 | Models for EV charging demand and infrastructure needs (EVI-Pro family), with web versions. |
@@ -1200,7 +1223,10 @@ Order inside each table: resources only in this track first, then ones shared wi
 |---|---|---|---|---|
 | `google-earth-engine` | [Google Earth Engine](https://earthengine.google.com/) | registration |  | Cloud catalogue and compute for satellite imagery and geospatial datasets (Landsat, Sentinel, NAIP, land cover, ERA5). Free for non-commercial use after registering a Cloud project; Python and JavaScript APIs. |
 | `nepa-mcp` | [NEPA MCP Toolkit (PermitAI, PNNL)](https://pnnl.github.io/nepa-mcp/) | mixed |  | 23 Model Context Protocol servers that give AI agents federal environmental data for siting, NEPA review and permitting: permitting schedules, protected areas, species and critical habitat, wetlands, flood hazards, soils, air quality, cultural resources, Tribal lands, demographics, brownfields and federal regulations. pip install nepa-mcp; code at github.com/pnnl/nepa-mcp. Census and EPA AQS servers need free API keys. |
+| `eshan-busbar-mapping` | [Busbar Mapping: buildout at California substations (browser)](https://www.eshansingh.xyz/busbarmapping/webapp/) | open | 2 | Maps observed buildout, reported projects and planning allocations at California substations (busbars). |
+| `eshan-california-grid-map` | [California Grid Map: transmission, generation, constraints (browser)](https://www.eshansingh.xyz/transmission/index.html) | open | 2 | Map of California transmission lines, generation, grid constraints and outage windows. |
 | `inframation` | [Inframation (inframation.io): map of the energy buildout (FREE BETA)](https://inframation.io/) | open | 2, 4 | Free while in beta, per https://inframation.io/pricing. Searchable map of planned, under-construction, operating and retired power plants, batteries, data centers, large loads, lines and substations in the US and GB, plus energy RFPs and funding, built from interconnection queues, EIA-860M and permit registers with every record linked to its source. Includes a site finder (land near high-voltage lines and substations, out of the floodplain), free RSS/JSON feeds and a keyless public API at https://api.inframation.io. |
+| `eshan-interconnection-queue` | [Interconnection Queue explorer (CAISO, browser)](https://www.eshansingh.xyz/interconnection/) | open | 2 | Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location. |
 
 ### E. Papers and reports
 
@@ -1302,7 +1328,7 @@ utility maps, ISO reports and synthetic grids.
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 126 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 135 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -1356,11 +1382,14 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `ac-grid-lab` | [AC Grid Lab (browser AC power flow)](https://www.eshansingh.xyz/acopf/) | open | tool |  | Browser tool: build a one-line network on a map or diagram and solve AC power flow; starter case is a California-inspired nine-bus network with voltage and line-loading checks. JSON import and export. |
 | `lfe-ainetus` | [AINETUS](https://lfenergy.org/projects/ainetus/) | open | tool |  | AI for Safety-Critical Network Infrastructures: human-centric AI components that support grid operators' real-time and planning decisions. LF Energy stage: Sandbox. Code: github.com/ainetus. |
 | `lfe-assetlife` | [AssetLife](https://lfenergy.org/projects/assetlife/) | open | tool |  | Python library for asset management: survival analysis, renewal theory and cost calculation for maintenance and replacement decisions. Apache-2.0. LF Energy stage: Sandbox. Code: github.com/AssetLife-project. |
+| `eshan-capacity-expansion` | [Capacity Expansion planner (browser)](https://www.eshansingh.xyz/grid-planner/planner.html) | open | tool |  | Finds a resource portfolio that meets an emissions target and shows its costs, constraints and assumptions. |
 | `lfe-compas` | [CoMPAS](https://lfenergy.org/projects/compas/) | open | tool |  | Shared software blocks for IEC 61850 profile configuration in digital substations. LF Energy stage: Early Adoption. Code: github.com/com-pas. |
 | `lfe-dynawo` | [Dynawo](https://lfenergy.org/projects/dyna%CF%89o/) | open | simulator |  | Simulation suite for power system dynamics: voltage, frequency, short circuit and stability with power-electronic resources and HVDC. Code: github.com/dynawo. |
 | `lfe-energnn` | [EnerGNN](https://lfenergy.org/projects/energnn/) | open | tool |  | Graph neural network stack (H2MG) for amortized optimization: trained once on many grid cases, it returns near-instant solutions to new ones. LF Energy stage: Sandbox. Code: github.com/energnn/energnn. |
 | `lfe-fidopower` | [FIDOpower](https://lfenergy.org/projects/fidopower/) | open | tool |  | Notebook-based tools for reproducible power system analysis. LF Energy stage: Sandbox. Code: github.com/fidopower. |
 | `genx` | [GenX capacity expansion model (MIT, Princeton)](https://github.com/GenXProject/GenX.jl) | open | simulator |  | Julia model that chooses which generation, storage and transmission to build and how to operate it, for low-carbon power system studies. GPL-2.0. Needs Julia and a solver. |
+| `eshan-grid-planner` | [Grid Planner: generation, storage and policy scenarios (browser)](https://www.eshansingh.xyz/grid-planner/index.html) | open | tool |  | Explore generation, storage and policy choices and their effect on dispatch, cost and emissions, for several regions. |
+| `eshan-grid-reliability-lab` | [Grid Reliability Lab: weather years and outages (browser)](https://www.eshansingh.xyz/reliability/) | open | tool |  | Single-area model that stress-tests weather years and equipment outages and shows supply shortfalls, their timing and uncertainty. |
 | `microsoft-gridsfm` | [GridSFM: small foundation models for the power grid (Microsoft Research)](https://github.com/microsoft/GridSFM) | open | simulator |  | Microsoft Research framework for small foundation models in grid optimization, starting with AC optimal power flow. Learns from graph representations of topology, load, dispatch, flows and voltages across many scenarios. Open checkpoint (GridSFM_Open), datasets on Hugging Face, and an open-data pipeline from OpenStreetMap to solved OPF cases. Suited to fast screening (contingencies, planning scenarios, new data center load) and to giving exact solvers a starting point, not replacing them. MIT. |
 | `loadflow-simulator-web` | [Load Flow Simulator (browser)](https://tool.adjiebrotots.com/loadflow-simulator/) | open | tool |  | Free browser tool: draw a single-line diagram and run AC Newton-Raphson or DC load flow (PyPSA-based), with animated flows. Examples include a 9-bus system, a 20/0.4 kV feeder and an HVDC link. Offers a link for AI agents to open a scenario. |
 | `manta` | [Manta: open energy system modelling platform](https://manta-plan.org/) | open | tool |  | Open-source application for energy system modelling with graphical no-code workflows and full customization; plug-ins for PyPSA, GenX, Sienna and other frameworks; runs in the cloud, locally or on-premise; AI-assisted setup, debugging and results exploration. Code: github.com/manta-plan/manta (Apache-2.0). Launched 2026; public roadmap and beta program. |
@@ -1368,6 +1397,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `lfe-opengridfm` | [OpenGridFM](https://lfenergy.org/projects/opengridfm/) | open | tool |  | Open framework for building and fine-tuning foundation models for power grids. LF Energy stage: Incubation. Code: github.com/gridfm. |
 | `lfe-p-swamp` | [p-SWAMP](https://lfenergy.org/projects/p-swamp/) | open | tool |  | Modular research environment for wide-area monitoring and protection with simulation. LF Energy stage: Sandbox. Code: github.com/p-swamp/P-SWAMP. |
 | `pandapower` | [pandapower](https://github.com/e2nIEE/pandapower) | open | simulator |  | Python power flow and optimal power flow on pandas tables, with standard test networks. |
+| `eshan-power-flow-solver` | [Power Flow Solver: DC optimal dispatch (browser)](https://www.eshansingh.xyz/opf/index.html) | open | tool |  | Browser tool: edit a network and solve DC dispatch to inspect line flows, prices, storage and unserved load. California example network. |
 | `lfe-power-grid-model` | [Power Grid Model](https://lfenergy.org/projects/power-grid-model/) | open | simulator |  | Fast calculation engine for distribution grids: power flow, state estimation and short circuit. LF Energy stage: Early Adoption. Code: github.com/PowerGridModel. |
 | `lfe-powsybl` | [PowSyBl](https://lfenergy.org/projects/powsybl/) | open | simulator |  | Library and tools for power system modelling: load flow, security analysis, dynamic simulation, many grid formats. MPL-2.0. LF Energy stage: Early Adoption. Code: github.com/powsybl. |
 | `pypsa` | [PyPSA](https://github.com/PyPSA/PyPSA) | open | simulator |  | Python power system optimization: capacity expansion, unit commitment and power flow. |
@@ -1397,8 +1427,13 @@ Order inside each table: resources only in this track first, then ones shared wi
 
 | id | Resource | Access | Also in track | What it is |
 |---|---|---|---|---|
+| `eshan-power-plant-census` | [Power Plant Census (California, browser)](https://www.eshansingh.xyz/cleanenergy/) | open |  | Follows named California generators over time with operating and market-stress indicators. |
+| `eshan-transmission-history` | [Transmission Project History (California, browser)](https://www.eshansingh.xyz/transmission-history/) | open |  | Compares sourced construction costs, completed-project spending and forecast histories for California transmission upgrades. |
+| `eshan-busbar-mapping` | [Busbar Mapping: buildout at California substations (browser)](https://www.eshansingh.xyz/busbarmapping/webapp/) | open | 1 | Maps observed buildout, reported projects and planning allocations at California substations (busbars). |
+| `eshan-california-grid-map` | [California Grid Map: transmission, generation, constraints (browser)](https://www.eshansingh.xyz/transmission/index.html) | open | 1 | Map of California transmission lines, generation, grid constraints and outage windows. |
 | `gridstatus` | [gridstatus (Python library)](https://github.com/gridstatus/gridstatus) | open | 3 | Python API for load, prices, fuel mix and queue data from US ISOs (CAISO, ERCOT, PJM, MISO, SPP, NYISO, ISO-NE). |
 | `inframation` | [Inframation (inframation.io): map of the energy buildout (FREE BETA)](https://inframation.io/) | open | 1, 4 | Free while in beta, per https://inframation.io/pricing. Searchable map of planned, under-construction, operating and retired power plants, batteries, data centers, large loads, lines and substations in the US and GB, plus energy RFPs and funding, built from interconnection queues, EIA-860M and permit registers with every record linked to its source. Includes a site finder (land near high-voltage lines and substations, out of the floodplain), free RSS/JSON feeds and a keyless public API at https://api.inframation.io. |
+| `eshan-interconnection-queue` | [Interconnection Queue explorer (CAISO, browser)](https://www.eshansingh.xyz/interconnection/) | open | 1 | Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location. |
 | `pravah` | Pravah: weather forecasting for the grid (India) (access on request) | on-request | 3 | Weather forecasting built for power grid operations in India. Not public: access on request. Email arhams@stanford.edu for a contact. |
 
 ### E. Papers and reports
@@ -1530,7 +1565,7 @@ energy use against real tariffs and demand response signals. Interested? Join th
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 143 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 149 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -1579,6 +1614,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 
 | id | Resource | Access | Kind | Also in track | What it is |
 |---|---|---|---|---|---|
+| `eshan-grid-operator-game` | [Grid Operator: dispatch learning game (browser)](https://www.eshansingh.xyz/grid-dispatch-test/) | open | tool |  | Learning game on a California scenario: commit generators, dispatch storage and prepare for the evening ramp. |
 | `kepler` | [Kepler (Kubernetes power exporter)](https://github.com/sustainable-computing-io/kepler) | open | tool |  | Exports estimated power use per Kubernetes pod and container as Prometheus metrics. |
 | `nilmtk` | [NILMTK: Non-Intrusive Load Monitoring Toolkit](https://github.com/nilmtk/nilmtk) | open | tool |  | Toolkit to disaggregate a whole-building meter into appliance loads, with loaders for public datasets including the US REDD dataset. Apache-2.0. |
 | `nrgise-open` | [NRGISE Open: local energy system simulator](https://github.com/nrgise-open/nrgise-open) | open | simulator |  | Python time-step simulation of local energy systems (PV, storage, loads) with control strategies: peak shaving, self-consumption, controller benchmarking, forecast-error studies, batch sweeps. pip install nrgise. CC BY-NC-SA 4.0 (non-commercial). |
@@ -1592,6 +1628,8 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `sustaindc` | [SustainDC (HPE dc-rl)](https://github.com/HewlettPackard/dc-rl) | open | simulator |  | Multi-agent RL environments for data center workload shifting, HVAC setpoints and batteries with carbon, weather and Alibaba/Google workload inputs. Metrics: energy, carbon, water, dropped tasks. Mixed MIT / CC BY-NC. |
 | `acnportal` | [acnportal / ACN-Sim (Caltech)](https://github.com/zach401/acnportal) | open | simulator | 4 | Simulator for scheduling many EV chargers under site capacity limits, plus a client for ACN-Data. BSD-3. |
 | `lfe-arras` | [Arras (formerly HiPAS GridLAB-D)](https://lfenergy.org/projects/arras/) | open | simulator | 2 | Grid and smart-grid simulation for utilities and researchers, the continuation of HiPAS GridLAB-D. LF Energy stage: Sandbox. Code: github.com/arras-energy/gridlabd. |
+| `eshan-battery-locator` | [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | open | tool | 4, 1 | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. |
+| `eshan-battery-revenue-index` | [Battery Revenue Index (CAISO, browser)](https://www.eshansingh.xyz/batteryindex/index.html) | open | tool | 4 | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. |
 | `carbon-aware-sdk` | [Carbon Aware SDK (Green Software Foundation)](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | open | tool | 4 | Web API and CLI that wrap carbon intensity providers and return the best time and location to run a workload. |
 | `lfe-citrineos` | [CitrineOS](https://lfenergy.org/projects/citrineos/) | open | tool | 4 | Open-source charger network management software for OCPP 2.0.1: monitor, control and manage charging stations. Code: github.com/citrineos/citrineos. |
 | `ed-uc-simulator-web` | [ED/UC Simulator: economic dispatch and unit commitment (browser)](https://tool.adjiebrotots.com/ed-uc-simulator/) | open | tool | 2 | Free browser tool: draw a network, decide which units run hour by hour and read nodal prices (LMP); PyPSA with the HiGHS solver. Examples include a PJM 5-bus case and solar plus battery. |
@@ -1621,8 +1659,11 @@ Order inside each table: resources only in this track first, then ones shared wi
 
 | id | Resource | Access | Also in track | What it is |
 |---|---|---|---|---|
+| `eshan-ca-clean-energy-dashboard` | [California's Path to 100% Clean Energy: daily CAISO dashboard](https://www.eshansingh.xyz/GridUtilization/california_clean_energy_progress.html) | open |  | Daily CAISO metrics for 2020 to 2025: clean energy share, curtailment, gas generation, battery discharge, net load, LMPs, negative-price hours and ancillary service prices. Sources stated: CAISO OASIS, EIA-930, CEC import mix. No download offered. |
+| `eshan-true-demand` | [California's True Demand: reported load plus rooftop solar (browser)](https://www.eshansingh.xyz/btmsolar/) | open |  | Compares reported CAISO grid demand with modeled behind-the-meter rooftop solar in the CAISO service area. |
 | `codibly-2030-5-accelerator` | [Codibly IEEE 2030.5 Accelerator](https://codibly.com/accelerators/ieee-2030-5-accelerator) | paid | 4 | Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source. |
 | `coral-npu` | [Coral NPU (Google)](https://github.com/google-coral/coralnpu) | open | 4 | Open machine learning accelerator core designed for energy-efficient AI at the edge. Hardware design, Apache-2.0. |
+| `eshan-dart-monitor` | [DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)](https://www.eshansingh.xyz/DARTspread/index.html) | open | 4 | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. |
 | `energyhub-derms` | [EnergyHub edge DERMS utility integrations](https://www.energyhub.com/edge-derms-platform/utility-integrations) | paid | 4 | Commercial DERMS integration gateway, including GE Vernova GridOS. No public API or sandbox. |
 | `epri-flex-mosaic` | [EPRI Flex MOSAIC](https://dcflex.epri.com/flex-mosaic) | mixed | 4 | Framework classifying data center flexibility by response characteristics across workloads, generation, storage and cooling. |
 | `gridstatus` | [gridstatus (Python library)](https://github.com/gridstatus/gridstatus) | open | 2 | Python API for load, prices, fuel mix and queue data from US ISOs (CAISO, ERCOT, PJM, MISO, SPP, NYISO, ISO-NE). |
@@ -1771,7 +1812,7 @@ delivered, and meet market or program rules.
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 95 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 98 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -1808,6 +1849,8 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `qualitylogic-evse-test-system` | [EVSE Test System (QualityLogic)](https://github.com/QualityLogic/evse-test-system) | open | tool |  | Modified EVerest stack for testing EV interoperability over DIN 70121 and ISO 15118-2, AC and DC: 20 conformance scenarios from CharIN and ChargeX specs, web dashboard, REST API, PCAP capture and software-in-the-loop mode without hardware. |
 | `acnportal` | [acnportal / ACN-Sim (Caltech)](https://github.com/zach401/acnportal) | open | simulator | 3 | Simulator for scheduling many EV chargers under site capacity limits, plus a client for ACN-Data. BSD-3. |
 | `andes` | [ANDES: power system transient dynamics in Python (CURENT)](https://github.com/CURENT/andes) | open | simulator | 2 | Python library for phasor-domain transient stability simulation with symbolic model definitions, including inverter-based resource models. See the repo for license. |
+| `eshan-battery-locator` | [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | open | tool | 3, 1 | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. |
+| `eshan-battery-revenue-index` | [Battery Revenue Index (CAISO, browser)](https://www.eshansingh.xyz/batteryindex/index.html) | open | tool | 3 | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. |
 | `carbon-aware-sdk` | [Carbon Aware SDK (Green Software Foundation)](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | open | tool | 3 | Web API and CLI that wrap carbon intensity providers and return the best time and location to run a workload. |
 | `lfe-citrineos` | [CitrineOS](https://lfenergy.org/projects/citrineos/) | open | tool | 3 | Open-source charger network management software for OCPP 2.0.1: monitor, control and manage charging stations. Code: github.com/citrineos/citrineos. |
 | `flex-pse` | [flex-pse: industrial energy flexibility optimization (Stanford)](https://github.com/flex-pse/flex-pse) | open | tool | 3 | Stanford open-source Pyomo/IDAES toolbox: model a facility as a time-discretized optimization, fit it from plant data, and schedule it against real electricity tariffs and demand response signals. pip install flex-pse. Apache-2.0. Community Slack: https://join.slack.com/t/flex-pse/shared_invite/zt-4b2va6ztg-K74JiAdHsmqY2CoGjbOmIQ |
@@ -1829,6 +1872,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `everest` | [EVerest: open-source EV charging software stack (LF Energy)](https://github.com/EVerest/EVerest) | open |  | Charger firmware and software stack implementing OCPP and ISO 15118 for EV charging stations. Apache-2.0. |
 | `codibly-2030-5-accelerator` | [Codibly IEEE 2030.5 Accelerator](https://codibly.com/accelerators/ieee-2030-5-accelerator) | paid | 3 | Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source. |
 | `coral-npu` | [Coral NPU (Google)](https://github.com/google-coral/coralnpu) | open | 3 | Open machine learning accelerator core designed for energy-efficient AI at the edge. Hardware design, Apache-2.0. |
+| `eshan-dart-monitor` | [DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)](https://www.eshansingh.xyz/DARTspread/index.html) | open | 3 | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. |
 | `energyhub-derms` | [EnergyHub edge DERMS utility integrations](https://www.energyhub.com/edge-derms-platform/utility-integrations) | paid | 3 | Commercial DERMS integration gateway, including GE Vernova GridOS. No public API or sandbox. |
 | `epri-flex-mosaic` | [EPRI Flex MOSAIC](https://dcflex.epri.com/flex-mosaic) | mixed | 3 | Framework classifying data center flexibility by response characteristics across workloads, generation, storage and cooling. |
 | `inframation` | [Inframation (inframation.io): map of the energy buildout (FREE BETA)](https://inframation.io/) | open | 1, 2 | Free while in beta, per https://inframation.io/pricing. Searchable map of planned, under-construction, operating and retired power plants, batteries, data centers, large loads, lines and substations in the US and GB, plus energy RFPs and funding, built from interconnection queues, EIA-860M and permit registers with every record linked to its source. Includes a site finder (land near high-voltage lines and substations, out of the floodplain), free RSS/JSON feeds and a keyless public API at https://api.inframation.io. |
@@ -2214,6 +2258,22 @@ ercot-legislative-update-2026 | track 2,3 | report | verified | ERCOT, Large Loa
 ercot-nprr1234 | track 2,3 | standard | verified | ERCOT NPRR1234, large load interconnection requirements | https://www.ercot.com/mktrules/issues/NPRR1234 | Interconnection and modeling requirements for loads of 25 MW or more.
 ercot-ride-through-notice | track 2,3 | filing | verified | ERCOT market notice, large electronic load ride-through (Jun 2025) | https://www.ercot.com/services/comm/mkt_notices/M-B062325-01 | ERCOT asked data center and crypto loads of 75 MW+ for voltage ride-through data because simultaneous trips threaten reliability.
 esa-worldcover | track 1 | dataset | open | ESA WorldCover | https://esa-worldcover.org/en | Global 10 m land cover maps for 2020 and 2021 from Sentinel-1 and Sentinel-2.
+eshan-battery-locator | track 3,4,1 | tool | open | Battery Locator: CAISO nodal opportunity scores (browser) | https://www.eshansingh.xyz/batterylocator/index.html | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score.
+eshan-battery-revenue-index | track 3,4 | tool | open | Battery Revenue Index (CAISO, browser) | https://www.eshansingh.xyz/batteryindex/index.html | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks.
+eshan-busbar-mapping | track 2,1 | tool | open | Busbar Mapping: buildout at California substations (browser) | https://www.eshansingh.xyz/busbarmapping/webapp/ | Maps observed buildout, reported projects and planning allocations at California substations (busbars).
+eshan-ca-clean-energy-dashboard | track 3 | tool | open | California's Path to 100% Clean Energy: daily CAISO dashboard | https://www.eshansingh.xyz/GridUtilization/california_clean_energy_progress.html | Daily CAISO metrics for 2020 to 2025: clean energy share, curtailment, gas generation, battery discharge, net load, LMPs, negative-price hours and ancillary service prices. Sources stated: CAISO OASIS, EIA-930, CEC import mix. No download offered.
+eshan-california-grid-map | track 1,2 | tool | open | California Grid Map: transmission, generation, constraints (browser) | https://www.eshansingh.xyz/transmission/index.html | Map of California transmission lines, generation, grid constraints and outage windows.
+eshan-capacity-expansion | track 2 | tool | open | Capacity Expansion planner (browser) | https://www.eshansingh.xyz/grid-planner/planner.html | Finds a resource portfolio that meets an emissions target and shows its costs, constraints and assumptions.
+eshan-dart-monitor | track 3,4 | tool | open | DART Monitor: day-ahead vs real-time price spreads (CAISO, browser) | https://www.eshansingh.xyz/DARTspread/index.html | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them.
+eshan-grid-operator-game | track 3 | tool | open | Grid Operator: dispatch learning game (browser) | https://www.eshansingh.xyz/grid-dispatch-test/ | Learning game on a California scenario: commit generators, dispatch storage and prepare for the evening ramp.
+eshan-grid-planner | track 2 | tool | open | Grid Planner: generation, storage and policy scenarios (browser) | https://www.eshansingh.xyz/grid-planner/index.html | Explore generation, storage and policy choices and their effect on dispatch, cost and emissions, for several regions.
+eshan-grid-reliability-lab | track 2 | tool | open | Grid Reliability Lab: weather years and outages (browser) | https://www.eshansingh.xyz/reliability/ | Single-area model that stress-tests weather years and equipment outages and shows supply shortfalls, their timing and uncertainty.
+eshan-interconnection-queue | track 1,2 | tool | open | Interconnection Queue explorer (CAISO, browser) | https://www.eshansingh.xyz/interconnection/ | Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location.
+eshan-power-flow-solver | track 2 | tool | open | Power Flow Solver: DC optimal dispatch (browser) | https://www.eshansingh.xyz/opf/index.html | Browser tool: edit a network and solve DC dispatch to inspect line flows, prices, storage and unserved load. California example network.
+eshan-power-plant-census | track 2 | tool | open | Power Plant Census (California, browser) | https://www.eshansingh.xyz/cleanenergy/ | Follows named California generators over time with operating and market-stress indicators.
+eshan-site-selection-atlas | track 1 | tool | open | Site Selection Atlas (California, browser) | https://www.eshansingh.xyz/siting/ | Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site.
+eshan-transmission-history | track 2 | tool | open | Transmission Project History (California, browser) | https://www.eshansingh.xyz/transmission-history/ | Compares sourced construction costs, completed-project spending and forecast histories for California transmission upgrades.
+eshan-true-demand | track 3 | tool | open | California's True Demand: reported load plus rooftop solar (browser) | https://www.eshansingh.xyz/btmsolar/ | Compares reported CAISO grid demand with modeled behind-the-meter rooftop solar in the CAISO service area.
 etsi-edge-native-2023 | track 1,4 | report | verified | ETSI White Paper 55, MEC support towards edge-native design (2023) | https://www.etsi.org/images/files/ETSIWhitePapers/ETSI-WP55-MEC_support_towards_Edge_native.pdf | Edge constraints: limited single-rack resources, heterogeneity, intermittent upstream links, user mobility, latency. Covers MEC 021 application mobility and MEC 011 discovery APIs.
 etsi-mec-overview | track 1,4 | standard | verified | ETSI MEC technical group | https://www.etsi.org/technical-groups/mec/ | Defines multi-access edge computing as cloud capabilities and an IT service environment at the network edge.
 etsi-mec-security-2022 | track 1,4 | report | verified | ETSI, Multi-access Edge Computing security white paper (2022) | https://www.etsi.org/newsroom/press-releases/2123-2022-09-etsi-publishes-a-new-white-paper-on-multi-access-edge-computing-security/ | Scope of edge security across federation, physical, data, network and application layers in multi-vendor edge ecosystems. Announcement only; full paper linked.

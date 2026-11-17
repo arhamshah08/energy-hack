@@ -61,7 +61,7 @@ energy use against real tariffs and demand response signals. Interested? Join th
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 143 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 149 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -110,6 +110,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 
 | id | Resource | Access | Kind | Also in track | What it is |
 |---|---|---|---|---|---|
+| `eshan-grid-operator-game` | [Grid Operator: dispatch learning game (browser)](https://www.eshansingh.xyz/grid-dispatch-test/) | open | tool |  | Learning game on a California scenario: commit generators, dispatch storage and prepare for the evening ramp. |
 | `kepler` | [Kepler (Kubernetes power exporter)](https://github.com/sustainable-computing-io/kepler) | open | tool |  | Exports estimated power use per Kubernetes pod and container as Prometheus metrics. |
 | `nilmtk` | [NILMTK: Non-Intrusive Load Monitoring Toolkit](https://github.com/nilmtk/nilmtk) | open | tool |  | Toolkit to disaggregate a whole-building meter into appliance loads, with loaders for public datasets including the US REDD dataset. Apache-2.0. |
 | `nrgise-open` | [NRGISE Open: local energy system simulator](https://github.com/nrgise-open/nrgise-open) | open | simulator |  | Python time-step simulation of local energy systems (PV, storage, loads) with control strategies: peak shaving, self-consumption, controller benchmarking, forecast-error studies, batch sweeps. pip install nrgise. CC BY-NC-SA 4.0 (non-commercial). |
@@ -123,6 +124,8 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `sustaindc` | [SustainDC (HPE dc-rl)](https://github.com/HewlettPackard/dc-rl) | open | simulator |  | Multi-agent RL environments for data center workload shifting, HVAC setpoints and batteries with carbon, weather and Alibaba/Google workload inputs. Metrics: energy, carbon, water, dropped tasks. Mixed MIT / CC BY-NC. |
 | `acnportal` | [acnportal / ACN-Sim (Caltech)](https://github.com/zach401/acnportal) | open | simulator | 4 | Simulator for scheduling many EV chargers under site capacity limits, plus a client for ACN-Data. BSD-3. |
 | `lfe-arras` | [Arras (formerly HiPAS GridLAB-D)](https://lfenergy.org/projects/arras/) | open | simulator | 2 | Grid and smart-grid simulation for utilities and researchers, the continuation of HiPAS GridLAB-D. LF Energy stage: Sandbox. Code: github.com/arras-energy/gridlabd. |
+| `eshan-battery-locator` | [Battery Locator: CAISO nodal opportunity scores (browser)](https://www.eshansingh.xyz/batterylocator/index.html) | open | tool | 4, 1 | CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score. |
+| `eshan-battery-revenue-index` | [Battery Revenue Index (CAISO, browser)](https://www.eshansingh.xyz/batteryindex/index.html) | open | tool | 4 | Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks. |
 | `carbon-aware-sdk` | [Carbon Aware SDK (Green Software Foundation)](https://github.com/Green-Software-Foundation/carbon-aware-sdk) | open | tool | 4 | Web API and CLI that wrap carbon intensity providers and return the best time and location to run a workload. |
 | `lfe-citrineos` | [CitrineOS](https://lfenergy.org/projects/citrineos/) | open | tool | 4 | Open-source charger network management software for OCPP 2.0.1: monitor, control and manage charging stations. Code: github.com/citrineos/citrineos. |
 | `ed-uc-simulator-web` | [ED/UC Simulator: economic dispatch and unit commitment (browser)](https://tool.adjiebrotots.com/ed-uc-simulator/) | open | tool | 2 | Free browser tool: draw a network, decide which units run hour by hour and read nodal prices (LMP); PyPSA with the HiGHS solver. Examples include a PJM 5-bus case and solar plus battery. |
@@ -152,8 +155,11 @@ Order inside each table: resources only in this track first, then ones shared wi
 
 | id | Resource | Access | Also in track | What it is |
 |---|---|---|---|---|
+| `eshan-ca-clean-energy-dashboard` | [California's Path to 100% Clean Energy: daily CAISO dashboard](https://www.eshansingh.xyz/GridUtilization/california_clean_energy_progress.html) | open |  | Daily CAISO metrics for 2020 to 2025: clean energy share, curtailment, gas generation, battery discharge, net load, LMPs, negative-price hours and ancillary service prices. Sources stated: CAISO OASIS, EIA-930, CEC import mix. No download offered. |
+| `eshan-true-demand` | [California's True Demand: reported load plus rooftop solar (browser)](https://www.eshansingh.xyz/btmsolar/) | open |  | Compares reported CAISO grid demand with modeled behind-the-meter rooftop solar in the CAISO service area. |
 | `codibly-2030-5-accelerator` | [Codibly IEEE 2030.5 Accelerator](https://codibly.com/accelerators/ieee-2030-5-accelerator) | paid | 4 | Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source. |
 | `coral-npu` | [Coral NPU (Google)](https://github.com/google-coral/coralnpu) | open | 4 | Open machine learning accelerator core designed for energy-efficient AI at the edge. Hardware design, Apache-2.0. |
+| `eshan-dart-monitor` | [DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)](https://www.eshansingh.xyz/DARTspread/index.html) | open | 4 | Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them. |
 | `energyhub-derms` | [EnergyHub edge DERMS utility integrations](https://www.energyhub.com/edge-derms-platform/utility-integrations) | paid | 4 | Commercial DERMS integration gateway, including GE Vernova GridOS. No public API or sandbox. |
 | `epri-flex-mosaic` | [EPRI Flex MOSAIC](https://dcflex.epri.com/flex-mosaic) | mixed | 4 | Framework classifying data center flexibility by response characteristics across workloads, generation, storage and cooling. |
 | `gridstatus` | [gridstatus (Python library)](https://github.com/gridstatus/gridstatus) | open | 2 | Python API for load, prices, fuel mix and queue data from US ISOs (CAISO, ERCOT, PJM, MISO, SPP, NYISO, ISO-NE). |

@@ -6969,6 +6969,354 @@
   "summary": "Browser app over a PyPSA optimization model of the California grid: configure demand, generation, storage, transmission and policy, then solve. No install."
  },
  {
+  "id": "eshan-site-selection-atlas",
+  "name": "Site Selection Atlas (California, browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/siting/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "1-sites"
+  ],
+  "role": [
+   "data",
+   "verifier"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Browser atlas comparing California sites for batteries, solar, wind, geothermal, hydrogen, data centers and closed-loop pumped hydro, with resource-specific evidence per site."
+ },
+ {
+  "id": "eshan-interconnection-queue",
+  "name": "Interconnection Queue explorer (CAISO, browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/interconnection/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Browser view of the CAISO generation interconnection queue: historical outcomes, active projects and the queue around a chosen location."
+ },
+ {
+  "id": "eshan-busbar-mapping",
+  "name": "Busbar Mapping: buildout at California substations (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/busbarmapping/webapp/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity",
+   "1-sites"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Maps observed buildout, reported projects and planning allocations at California substations (busbars)."
+ },
+ {
+  "id": "eshan-california-grid-map",
+  "name": "California Grid Map: transmission, generation, constraints (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/transmission/index.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Map of California transmission lines, generation, grid constraints and outage windows."
+ },
+ {
+  "id": "eshan-transmission-history",
+  "name": "Transmission Project History (California, browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/transmission-history/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Compares sourced construction costs, completed-project spending and forecast histories for California transmission upgrades."
+ },
+ {
+  "id": "eshan-power-flow-solver",
+  "name": "Power Flow Solver: DC optimal dispatch (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/opf/index.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "verifier"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Browser tool: edit a network and solve DC dispatch to inspect line flows, prices, storage and unserved load. California example network."
+ },
+ {
+  "id": "eshan-grid-reliability-lab",
+  "name": "Grid Reliability Lab: weather years and outages (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/reliability/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "verifier"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Single-area model that stress-tests weather years and equipment outages and shows supply shortfalls, their timing and uncertainty."
+ },
+ {
+  "id": "eshan-grid-planner",
+  "name": "Grid Planner: generation, storage and policy scenarios (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/grid-planner/index.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "verifier"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Explore generation, storage and policy choices and their effect on dispatch, cost and emissions, for several regions."
+ },
+ {
+  "id": "eshan-capacity-expansion",
+  "name": "Capacity Expansion planner (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/grid-planner/planner.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "proposer",
+   "verifier"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Finds a resource portfolio that meets an emissions target and shows its costs, constraints and assumptions."
+ },
+ {
+  "id": "eshan-grid-operator-game",
+  "name": "Grid Operator: dispatch learning game (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/grid-dispatch-test/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "3-load-management"
+  ],
+  "role": [
+   "verifier"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Learning game on a California scenario: commit generators, dispatch storage and prepare for the evening ramp."
+ },
+ {
+  "id": "eshan-battery-locator",
+  "name": "Battery Locator: CAISO nodal opportunity scores (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/batterylocator/index.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation",
+   "1-sites"
+  ],
+  "role": [
+   "data",
+   "metric"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "CAISO nodal prices and opportunity scores for battery locations, with the drivers behind each score."
+ },
+ {
+  "id": "eshan-battery-revenue-index",
+  "name": "Battery Revenue Index (CAISO, browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/batteryindex/index.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "metric"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Compares public-data CAISO battery revenue estimates against day-ahead energy benchmarks."
+ },
+ {
+  "id": "eshan-dart-monitor",
+  "name": "DART Monitor: day-ahead vs real-time price spreads (CAISO, browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/DARTspread/index.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "data"
+  ],
+  "tag": [
+   "coordination"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Tracks CAISO day-ahead versus real-time price spreads, forecast changes and the hours that drive them."
+ },
+ {
+  "id": "eshan-true-demand",
+  "name": "California's True Demand: reported load plus rooftop solar (browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/btmsolar/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "3-load-management"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Compares reported CAISO grid demand with modeled behind-the-meter rooftop solar in the CAISO service area."
+ },
+ {
+  "id": "eshan-power-plant-census",
+  "name": "Power Plant Census (California, browser)",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/cleanenergy/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Follows named California generators over time with operating and market-stress indicators."
+ },
+ {
+  "id": "eshan-ca-clean-energy-dashboard",
+  "name": "California's Path to 100% Clean Energy: daily CAISO dashboard",
+  "creator": "Dr. Eshan Singh",
+  "url": "https://www.eshansingh.xyz/GridUtilization/california_clean_energy_progress.html",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "3-load-management"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "Free web tool",
+  "summary": "Daily CAISO metrics for 2020 to 2025: clean energy share, curtailment, gas generation, battery discharge, net load, LMPs, negative-price hours and ancillary service prices. Sources stated: CAISO OASIS, EIA-930, CEC import mix. No download offered."
+ },
+ {
   "id": "flex-pse",
   "name": "flex-pse: industrial energy flexibility optimization (Stanford)",
   "creator": "Stanford",
