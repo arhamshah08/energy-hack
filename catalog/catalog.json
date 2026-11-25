@@ -6551,6 +6551,30 @@
   "summary": "Microsoft Research framework for small foundation models in grid optimization, starting with AC optimal power flow. Learns from graph representations of topology, load, dispatch, flows and voltages across many scenarios. Open checkpoint (GridSFM_Open), datasets on Hugging Face, and an open-data pipeline from OpenStreetMap to solved OPF cases. Suited to fast screening (contingencies, planning scenarios, new data center load) and to giving exact solvers a starting point, not replacing them. MIT."
  },
  {
+  "id": "pfdelta",
+  "name": "PFΔ (PFDelta): power flow benchmark dataset (MIT MOSSLab)",
+  "creator": "MIT MOSSLab (Rivera, Bhagavathula, Carbonero, Donti)",
+  "url": "https://github.com/MOSSLab-MIT/pfdelta",
+  "kind": "benchmark",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "data",
+   "metric"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "MIT",
+  "summary": "859,800 solved AC power flow cases on six PGLib grids (IEEE 14, 30, 57, 118; GOC 500, 2000 bus) with N, N-1 and N-2 outages and close-to-infeasible cases near voltage stability limits. Data on Hugging Face (huggingface.co/datasets/pfdelta/pfdelta) in PowerModels.jl JSON, a PyTorch Geometric loader, 12 standard tasks (in-distribution, data efficiency, unseen grid sizes, hard cases), and baseline GNNs (CANOS, PowerFlowNet, Graph Neural Solver). NeurIPS 2025 Datasets and Benchmarks. Julia only needed to regenerate data. MIT."
+ },
+ {
   "id": "timecopilot",
   "name": "TimeCopilot: agentic forecasting framework",
   "creator": "TimeCopilot",

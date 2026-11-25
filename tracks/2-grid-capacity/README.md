@@ -32,7 +32,7 @@ utility maps, ISO reports and synthetic grids.
 |---|---|
 | Data | `gridstatus-io` (LMP, demand, fuel mix across all US ISOs, https://www.gridstatus.io/), `pge-ica` (PG&E GRIP, https://grip.pge.com/), `tamu-activsg10k`, `tamu-activsg2000`, `pge-grip-guide`, `sce-ica-featureserver`, `eia-930`, `gridstatus`, `pjm-historical-forecasts`, `surge-load-forecast`, `pravah` (grid weather forecasting for India, access on request: arhams@stanford.edu) |
 | Verifier | `loadflow-simulator-web`, `ac-grid-lab`, `pypsa-ca-app` (browser, no install), `lfe-powsybl`, `lfe-power-grid-model`, `lfe-dynawo` (LF Energy), `pandapower`, `matpower`, `microsoft-gridsfm` (fast AC-OPF surrogate), `andes` (dynamics), `dc-emt-model` (data center EMT), `openibr` (grid-forming controls), `opendssdirect`, `gridlab-d`, `pypsa`, `pypsa-usa` |
-| Metric | MW added before a thermal or voltage violation, violations under N-1, forecast error |
+| Metric | MW added before a thermal or voltage violation, violations under N-1, forecast error. `pfdelta` gives solved N-1/N-2 power flow cases and standard tasks to score a learned solver |
 | Proposer | A model or search that suggests where and how much load to add, or how to split it |
 
 ## 4. Outputs that demo well
@@ -59,7 +59,7 @@ utility maps, ISO reports and synthetic grids.
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 135 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 136 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -128,6 +128,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `lfe-opengridfm` | [OpenGridFM](https://lfenergy.org/projects/opengridfm/) | open | tool |  | Open framework for building and fine-tuning foundation models for power grids. LF Energy stage: Incubation. Code: github.com/gridfm. |
 | `lfe-p-swamp` | [p-SWAMP](https://lfenergy.org/projects/p-swamp/) | open | tool |  | Modular research environment for wide-area monitoring and protection with simulation. LF Energy stage: Sandbox. Code: github.com/p-swamp/P-SWAMP. |
 | `pandapower` | [pandapower](https://github.com/e2nIEE/pandapower) | open | simulator |  | Python power flow and optimal power flow on pandas tables, with standard test networks. |
+| `pfdelta` | [PFΔ (PFDelta): power flow benchmark dataset (MIT MOSSLab)](https://github.com/MOSSLab-MIT/pfdelta) | open | benchmark |  | 859,800 solved AC power flow cases on six PGLib grids (IEEE 14, 30, 57, 118; GOC 500, 2000 bus) with N, N-1 and N-2 outages and close-to-infeasible cases near voltage stability limits. Data on Hugging Face (huggingface.co/datasets/pfdelta/pfdelta) in PowerModels.jl JSON, a PyTorch Geometric loader, 12 standard tasks (in-distribution, data efficiency, unseen grid sizes, hard cases), and baseline GNNs (CANOS, PowerFlowNet, Graph Neural Solver). NeurIPS 2025 Datasets and Benchmarks. Julia only needed to regenerate data. MIT. |
 | `eshan-power-flow-solver` | [Power Flow Solver: DC optimal dispatch (browser)](https://www.eshansingh.xyz/opf/index.html) | open | tool |  | Browser tool: edit a network and solve DC dispatch to inspect line flows, prices, storage and unserved load. California example network. |
 | `lfe-power-grid-model` | [Power Grid Model](https://lfenergy.org/projects/power-grid-model/) | open | simulator |  | Fast calculation engine for distribution grids: power flow, state estimation and short circuit. LF Energy stage: Early Adoption. Code: github.com/PowerGridModel. |
 | `lfe-powsybl` | [PowSyBl](https://lfenergy.org/projects/powsybl/) | open | simulator |  | Library and tools for power system modelling: load flow, security analysis, dynamic simulation, many grid formats. MPL-2.0. LF Energy stage: Early Adoption. Code: github.com/powsybl. |

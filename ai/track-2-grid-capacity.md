@@ -2,7 +2,7 @@
 
 Grid-friendly compute resources, free for anyone. First made for SF x MIT Hack Day: Energy (8 Nov 2026). Full repo: https://github.com/arhamshah08/energy-hack. Questions: arhams@stanford.edu. Feedback or corrections (also tool creators): https://forms.gle/k1pnQ4dtvfcGkuGK6
 
-Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 135 resources below.
+Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 136 resources below.
 
 ## Ready-made problems (RFQs) for this track
 
@@ -57,7 +57,7 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **Overpass API (OpenStreetMap queries)** by OpenStreetMap community (Roland Olbricht): Query OpenStreetMap features by tag and area, e.g. power=substation, power=line with voltage, building footprints. No key; public endpoints are rate-limited. OSM coverage of grid assets is volunteer-mapped and uneven. (access: open; tracks: 1,2; id: overpass-api) https://wiki.openstreetmap.org/wiki/Overpass_API
 - **SCE ICA ArcGIS FeatureServer**: Machine-readable SCE integration capacity layers. Tables at .../hosted/ICA_Tables/FeatureServer. (access: open; tracks: 2; id: sce-ica-featureserver) https://drpep.sce.com/arcgis_server/rest/services/hosted/ICA_Layer/FeatureServer
 
-### Simulators and benchmarks (14)
+### Simulators and benchmarks (15)
 
 - **ANDES: power system transient dynamics in Python (CURENT)** by CURENT (Hantao Cui et al.): Python library for phasor-domain transient stability simulation with symbolic model definitions, including inverter-based resource models. See the repo for license. (access: open; tracks: 2,4; id: andes) https://github.com/CURENT/andes
 - **Arras (formerly HiPAS GridLAB-D)** by LF Energy; GridLAB-D originally developed by PNNL for US DOE: Grid and smart-grid simulation for utilities and researchers, the continuation of HiPAS GridLAB-D. LF Energy stage: Sandbox. Code: github.com/arras-energy/gridlabd. (access: open; tracks: 2,3; id: lfe-arras) https://lfenergy.org/projects/arras/
@@ -69,6 +69,7 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **OpenDSSDirect.py** by DSS-Extensions (OpenDSS by EPRI): Python bindings for OpenDSS distribution system simulator. Used for feeder-level hosting capacity studies. (access: open; tracks: 2; id: opendssdirect) https://github.com/dss-extensions/OpenDSSDirect.py
 - **OpenIBR: open-source grid-forming controls** by Heron Power: Universal grid-forming controller for inverter-based resources and large electronic loads such as data centers, aligned with IEEE 2800 and UNIFI. v1.1 builds IEEE/CIGRE TB958 DLLs from the open C code for PSCAD and similar tools, with debug outputs and a COMTRADE-logging test environment. Code: github.com/HeronPower/OpenIBR; DLL guide: github.com/HeronPower/OpenIBR/blob/dev/documentation/9_using_the_ieee_cigre_dll.md (access: open; tracks: 2,3; id: openibr) https://www.openibr.org/
 - **pandapower** by Fraunhofer IEE and University of Kassel: Python power flow and optimal power flow on pandas tables, with standard test networks. (access: open; tracks: 2; id: pandapower) https://github.com/e2nIEE/pandapower
+- **PFΔ (PFDelta): power flow benchmark dataset (MIT MOSSLab)** by MIT MOSSLab (Rivera, Bhagavathula, Carbonero, Donti): 859,800 solved AC power flow cases on six PGLib grids (IEEE 14, 30, 57, 118; GOC 500, 2000 bus) with N, N-1 and N-2 outages and close-to-infeasible cases near voltage stability limits. Data on Hugging Face (huggingface.co/datasets/pfdelta/pfdelta) in PowerModels.jl JSON, a PyTorch Geometric loader, 12 standard tasks (in-distribution, data efficiency, unseen grid sizes, hard cases), and baseline GNNs (CANOS, PowerFlowNet, Graph Neural Solver). NeurIPS 2025 Datasets and Benchmarks. Julia only needed to regenerate data. MIT. (access: open; tracks: 2; id: pfdelta) https://github.com/MOSSLab-MIT/pfdelta
 - **Power Grid Model** by LF Energy community: Fast calculation engine for distribution grids: power flow, state estimation and short circuit. LF Energy stage: Early Adoption. Code: github.com/PowerGridModel. (access: open; tracks: 2; id: lfe-power-grid-model) https://lfenergy.org/projects/power-grid-model/
 - **PowSyBl** by RTE (France): Library and tools for power system modelling: load flow, security analysis, dynamic simulation, many grid formats. MPL-2.0. LF Energy stage: Early Adoption. Code: github.com/powsybl. (access: open; tracks: 2; id: lfe-powsybl) https://lfenergy.org/projects/powsybl/
 - **PyPSA** by PyPSA team: Python power system optimization: capacity expansion, unit commitment and power flow. (access: open; tracks: 2; id: pypsa) https://github.com/PyPSA/PyPSA
