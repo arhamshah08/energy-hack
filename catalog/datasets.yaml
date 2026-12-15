@@ -624,3 +624,48 @@
   access: open
   license: "Public domain (US government data)"
   summary: "Ready-to-load CSV: hourly 2025 demand, day-ahead forecast, net generation, interchange and generation by fuel (coal, gas, nuclear, hydro, solar, wind, battery and more) for CAISO, ERCOT, PJM, MISO, NYISO, ISO-NE, SPP, BPA, Duke, Southern, TVA, FPL. Plus an annual summary file. One-line pandas loader in the README."
+
+# ---------- RPG Lab, University of Houston, and general data hubs (added 2026-12-15) ----------
+- id: rpglab-tx-123bt
+  name: "TX-123BT: synthetic Texas 123-bus 345 kV system with weather-dependent profiles (RPG Lab, University of Houston)"
+  url: "https://rpglab.github.io/resources/TX-123BT/"
+  kind: dataset
+  domain: [edge-compute, grid-fusion]
+  track: [1-sites, 2-grid-capacity]
+  role: [data]
+  tag: [simulation]
+  access: open
+  license: "CC BY 4.0"
+  summary: "Synthetic Texas 345 kV backbone (123 buses) with hourly weather-dependent load, solar, wind and dynamic line rating profiles for 2017 to 2021, plus GIS and weather data. Download on Figshare (doi 10.6084/m9.figshare.22144616); SCUC sample code in github.com/rpglab/SCUC_Dynamic_Line_Rating."
+
+- id: rpglab-ev-load-data
+  name: "Multi-year residential Level-2 EV charging load dataset (RPG Lab, University of Houston)"
+  url: "https://rpglab.github.io/resources/EV-load-data/"
+  kind: dataset
+  domain: [edge-compute]
+  track: [3-load-management, 4-aggregation]
+  role: [data]
+  access: open
+  license: "CC BY 4.0"
+  summary: "Two synthetic multi-year sets of home Level-2 EV charging derived from real utility data: start and end time, duration and energy per charging event, 1-hour load. Python and MATLAB loaders. Figshare doi 10.6084/m9.figshare.30601655."
+
+- id: openei
+  name: "OpenEI (Open Energy Information)"
+  url: "https://openei.org/wiki/Main_Page"
+  link_check: blocks-bots
+  kind: dataset
+  domain: [edge-compute, grid-fusion]
+  track: [1-sites, 3-load-management]
+  role: [data]
+  access: open
+  summary: "DOE-backed open energy data wiki and repository: utility rates, building load profiles, resource data and submitted research datasets. The Utility Rate Database is listed separately (openei-urdb)."
+
+- id: uci-ml-repository
+  name: "UCI Machine Learning Repository"
+  url: "https://archive.ics.uci.edu/"
+  kind: dataset
+  domain: [edge-compute]
+  track: [3-load-management]
+  role: [data]
+  access: open
+  summary: "General ML dataset archive with several energy sets, e.g. Individual Household Electric Power Consumption (1-minute data, one house, about 4 years) and appliance energy prediction. Small, clean sets for prototyping forecasting or disaggregation."

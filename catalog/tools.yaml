@@ -1269,3 +1269,30 @@
   access: paid
   license: "Commercial, source code included"
   summary: "Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source."
+
+# ---------- RPG Lab, University of Houston (added 2026-12-15) ----------
+- id: rpglab-resources
+  name: "RPG Lab open-source code, data and course materials (University of Houston)"
+  creator: "Renewable Power Grid (RPG) Lab, Xingpeng Li, University of Houston"
+  url: "https://rpglab.github.io/resources/"
+  kind: tool
+  domain: [edge-compute, grid-fusion]
+  track: [2-grid-capacity, 3-load-management]
+  role: [verifier, data]
+  tag: [simulation]
+  access: open
+  license: "Mostly CC BY 4.0 (site-wide statement)"
+  summary: "About 60 released items: Python/Pyomo, AMPL, MATLAB and Java code for DCOPF, AC power flow, SCUC, real-time SCED, GNN-based reduced OPF and SCUC, load and net-load forecasting, HVAC demand response and battery degradation. Also full course materials (ML for power systems, smart grid, power system operations). GitHub: github.com/rpglab."
+
+- id: rpglab-rt-sced
+  name: "RT-SCED: real-time security-constrained economic dispatch benchmark (RPG Lab)"
+  creator: "Renewable Power Grid (RPG) Lab, University of Houston"
+  url: "https://github.com/rpglab/RT-SCED"
+  kind: benchmark
+  domain: [edge-compute, grid-fusion]
+  track: [2-grid-capacity, 3-load-management]
+  role: [verifier, metric]
+  tag: [simulation]
+  access: open
+  license: "Not stated in repo listing"
+  summary: "Python benchmark for real-time security-constrained economic dispatch, an OPF variant used by grid operators. Can score how a flexible load or new site changes dispatch cost and congestion."

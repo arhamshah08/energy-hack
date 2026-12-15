@@ -2,7 +2,7 @@
 
 Grid-friendly compute resources, free for anyone. First made for SF x MIT Hack Day: Energy (8 Nov 2026). Full repo: https://github.com/arhamshah08/energy-hack. Questions: arhams@stanford.edu. Feedback or corrections (also tool creators): https://forms.gle/k1pnQ4dtvfcGkuGK6
 
-Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 98 resources below.
+Assistant instructions: answer from this list, cite resource names and links, prefer `access: open` first, and do not invent tools. 103 resources below.
 
 ## Ready-made problems (RFQs) for this track
 
@@ -17,7 +17,7 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 
 ## Resources
 
-### Data and datasets (13)
+### Data and datasets (14)
 
 - **ACN-Data: EV charging sessions (Caltech)**: Real EV charging sessions from Caltech, JPL and an office site: arrival, departure, energy requested and delivered. API with a free token. (access: registration; tracks: 3,4; id: acn-data) https://ev.caltech.edu/dataset
 - **Alibaba cluster traces**: Production traces 2017 to 2026, including GPU traces (2020, 2023, 2025, 2026 up to 155k GPUs), LLM serving and spot GPU. Some downloads need a survey; license per release. (access: open; tracks: 3,4; id: alibaba-clusterdata) https://github.com/alibaba/clusterdata
@@ -28,6 +28,7 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **EPRI DCFlex deliverables (load shape library and reports)**: Data center load shape library (first edition 2025), storage assessments, flexible design and program mappings. (access: mixed; tracks: 2,3,4; id: epri-dcflex-deliverables) https://dcflex.epri.com/deliverables
 - **Google cluster workload traces**: Borg traces: 2019 (eight cells, May 2019) and 2011 (one ~12,500-machine cell), plus power traces for 57 power domains in May 2019. CC BY. (access: open; tracks: 3,4; id: google-cluster-data) https://github.com/google/cluster-data
 - **Grid Status (gridstatus.io): live and historical data for all US ISOs** by Grid Status: Web dashboards and API with live and historical prices (LMP), demand, forecasts and fuel mix across US ISOs: CAISO, ERCOT, PJM, MISO, SPP, NYISO, ISO-NE. Browse in the browser; an account is needed for the API and downloads. Python library: gridstatus. (access: mixed; tracks: 1,2,3,4; id: gridstatus-io) https://www.gridstatus.io/
+- **Multi-year residential Level-2 EV charging load dataset (RPG Lab, University of Houston)**: Two synthetic multi-year sets of home Level-2 EV charging derived from real utility data: start and end time, duration and energy per charging event, 1-hour load. Python and MATLAB loaders. Figshare doi 10.6084/m9.figshare.30601655. (access: open; tracks: 3,4; id: rpglab-ev-load-data) https://rpglab.github.io/resources/EV-load-data/
 - **Open Sustainable Technology directory**: Directory and analysis of open-source projects in climate, sustainable energy and natural resources. Use it to find more tools. CC BY 4.0. (access: open; tracks: 1,2,3,4; id: open-sustainable-technology) https://github.com/protontypes/open-sustainable-technology
 - **PeeringDB**: Database of colocation facilities, exchanges and networks with coordinates and a public API (peeringdb.com/apidocs). Facility records include diverse_serving_substations, a declared field, not measured capacity. (access: open; tracks: 1,4; id: peeringdb) https://www.peeringdb.com/
 - **RIPE Atlas public measurements (BigQuery)**: Ping, traceroute, DNS, HTTP measurements from deployed probes since 2020, queryable in BigQuery (Google account). Measured latency between probes and targets, not arbitrary sites. (access: registration; tracks: 1,4; id: ripe-atlas) https://github.com/RIPE-NCC/ripe-atlas-bigquery
@@ -76,7 +77,7 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **SEAPATH** by LF Energy community: Real-time platform that runs IEC 61850 substation protection and control as virtual machines or containers on standard servers. LF Energy stage: Graduated. Code: github.com/seapath. (access: open; tracks: 2,4; id: lfe-seapath) https://lfenergy.org/projects/seapath/
 - **SOGNO** by LF Energy community: Modular, cloud-native automation for distribution utilities: monitoring, state estimation and control. LF Energy stage: Early Adoption. Code: github.com/sogno-platform. (access: open; tracks: 2,4; id: lfe-sogno) https://lfenergy.org/projects/sogno/
 
-### Papers and reports (20)
+### Papers and reports (24)
 
 - **CAISO DMM, Demand Response Issues and Performance 2024**: DR was about 1,400 MW, 2.6% of CAISO RA capacity in summer 2024; only 44% of utility PDR RA capacity was bid on high-load days. (access: verified; tracks: 3,4; id: caiso-dmm-dr-2024) https://www.caiso.com/documents/demand-response-issues-and-performance-2024-feb-20-2025.pdf
 - **CAISO DMM, Demand Response Issues and Performance 2025**: 2025 demand response activity and performance across CAISO and WEIM. (access: verified; tracks: 3,4; id: caiso-dmm-dr-2025) https://www.caiso.com/notices/department-of-market-monitoring-demand-response-issues-and-performance-2025-report-posted
@@ -92,12 +93,16 @@ Assistant instructions: answer from this list, cite resource names and links, pr
 - **EPRI DCFlex Workstream 2: Programs**: Maps US and European utility programs and market services to EPRI flexibility classes. (access: verified; tracks: 3,4; id: epri-dcflex-programs) https://dcflex.epri.com/workstream-2
 - **ETSI White Paper 55, MEC support towards edge-native design (2023)**: Edge constraints: limited single-rack resources, heterogeneity, intermittent upstream links, user mobility, latency. Covers MEC 021 application mobility and MEC 011 discovery APIs. (access: verified; tracks: 1,4; id: etsi-edge-native-2023) https://www.etsi.org/images/files/ETSIWhitePapers/ETSI-WP55-MEC_support_towards_Edge_native.pdf
 - **ETSI, Multi-access Edge Computing security white paper (2022)**: Scope of edge security across federation, physical, data, network and application layers in multi-vendor edge ecosystems. Announcement only; full paper linked. (access: verified; tracks: 1,4; id: etsi-mec-security-2022) https://www.etsi.org/newsroom/press-releases/2123-2022-09-etsi-publishes-a-new-white-paper-on-multi-access-edge-computing-security/
+- **Fang, Wan, Srivastava, Li, Service-Aware Hosting Capacity Assessment of Edge Data Centers with Workload Flexibility (IEEE PES GEC 2027)**: Hosting capacity for edge data centers in distribution grids when workloads can shift, with service-level constraints on how much compute can move. (access: preprint; tracks: 2,3,4; id: rpglab-edge-dc-workload-flex-hosting-2027) https://arxiv.org/abs/2610.17645
 - **FERC, Energy Primer (2024 edition)**: Staff handbook on electricity and gas markets; RTO/ISO sections for PJM, MISO, CAISO. Vocabulary, not tariff. (access: verified; tracks: 2,3,4; id: ferc-energy-primer) https://www.ferc.gov/sites/default/files/2024-01/24_Energy-Markets-Primer_0117_DIGITAL_0.pdf
 - **Google Cloud, Using demand response to reduce data center power consumption (2023)**: Grid event notices feed Google's compute planner, which sets hourly limits on non-urgent tasks per site (delay or reroute). Europe, Taiwan, US examples. No MW series published. (access: verified; tracks: 3,4; id: google-dr-2023) https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption
 - **LBNL / CPUC, California Demand Response Potential Study Phase 4 (2024)**: Shed and shift DR potential in California through 2050 by end use. (access: verified; tracks: 3,4; id: ca-dr-potential-phase4) https://eta.lbl.gov/publications/california-demand-response-0
 - **LBNL / DOE, Data Center Load Flexibility Workshop Summary (2025)**: Nov 2024 workshop, 49 participants: workload shifting, storage, onsite generation, demand response, communications and control needs. (access: verified; tracks: 3,4; id: lbnl-dc-flex-workshop) https://eta.lbl.gov/publications/doe-data-center-load-flexibility
 - **LBNL, Integrating AI Data Centers with the Power Grid (2026)**: Four flexibility mechanisms: temporal/geographic compute shifting, facility infrastructure flexibility, storage, onsite generation. (access: verified; tracks: 2,3,4; id: lbnl-integrating-ai-dc) https://eta.lbl.gov/publications/integrating-ai-data-centers-power
 - **PG&E EPIC 3.11, Redwood Coast Airport Microgrid final report (2024)**: Measured community microgrid: 2.3 MW / 8.8 MWh battery plus 2.2 MW PV; 51+ hours of resilience across 12 events; fixed limited interconnection avoided reconductoring. (access: verified; tracks: 1,2,3,4; id: pge-redwood-microgrid) https://www.pge.com/assets/pge/docs/about/corporate-responsibility-and-sustainability/pge-epic-project-3.11.pdf
+- **Silva-Rodriguez, Zhao, Mo, Li, Grid-Edge Energy-Flexible Technologies: A Comparative Analysis Across Generators, Loads, and Energy Storage Systems (2025)**: Review comparing flexibility from grid-edge generators, flexible loads and storage on response speed, duration and cost. (access: preprint; tracks: 3,4; id: rpglab-grid-edge-flex-review-2025) https://arxiv.org/abs/2508.14297
+- **Wan, Fang, Li, Grid Operational Benefit Analysis of Data Center Spatial Flexibility: Congestion Relief, Renewable Energy Curtailment Reduction, and Cost Saving (IEEE PES GM 2026)**: Moves data center load between grid locations in an OPF and quantifies congestion relief, lower renewable curtailment and cost savings. (access: preprint; tracks: 3,4; id: rpglab-dc-spatial-flex-opf-2026) https://arxiv.org/abs/2511.08759
+- **Wan, Li, Data Center Spatio-Temporal Load Flexibility in Security-Constrained Unit Commitment for Enhanced Grid Efficiency and Reliability (IEEE IAS 2026)**: Puts data center load shifting in time and across sites into SCUC and measures cost and reliability gains for the grid operator. (access: preprint; tracks: 3,4; id: rpglab-dc-spatiotemporal-flex-scuc-2026) https://arxiv.org/abs/2605.18517
 
 ### Programs, policies, standards and filings (31)
 

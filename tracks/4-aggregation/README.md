@@ -57,7 +57,7 @@ delivered, and meet market or program rules.
 
 <!-- BEGIN GENERATED -->
 
-_Generated from the catalog by `scripts/build.py`. 98 resources tagged with this track._
+_Generated from the catalog by `scripts/build.py`. 103 resources tagged with this track._
 
 Order inside each table: resources only in this track first, then ones shared with other tracks. Verified sources before preprints.
 
@@ -71,6 +71,7 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `cec-dsgs-docket` | [CEC docket 22-RENEW-01 (DSGS data and guidelines)](https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=22-RENEW-01) | open | 3 | Includes anonymized 2024 and 2025 storage VPP performance workbooks (monthly site and hourly discharge), enrolled capacity by county. Measured distributed storage, not compute. |
 | `eia-861` | [EIA-861 Annual Electric Power Industry Report](https://www.eia.gov/electricity/data/eia861/) | open | 3 | Utility-level sales, customers, revenue, demand response program enrollment and distributed generation by US utility. |
 | `google-cluster-data` | [Google cluster workload traces](https://github.com/google/cluster-data) | open | 3 | Borg traces: 2019 (eight cells, May 2019) and 2011 (one ~12,500-machine cell), plus power traces for 57 power domains in May 2019. CC BY. |
+| `rpglab-ev-load-data` | [Multi-year residential Level-2 EV charging load dataset (RPG Lab, University of Houston)](https://rpglab.github.io/resources/EV-load-data/) | open | 3 | Two synthetic multi-year sets of home Level-2 EV charging derived from real utility data: start and end time, duration and energy per charging event, 1-hour load. Python and MATLAB loaders. Figshare doi 10.6084/m9.figshare.30601655. |
 | `peeringdb` | [PeeringDB](https://www.peeringdb.com/) | open | 1 | Database of colocation facilities, exchanges and networks with coordinates and a public API (peeringdb.com/apidocs). Facility records include diverse_serving_substations, a declared field, not measured capacity. |
 | `starter-us-grid-hourly-2025` | [Starter data: US grid demand and generation, hourly, 2025 (12 operators)](https://github.com/arhamshah08/energy-hack/tree/main/data/grid-hourly-2025) | open | 2, 3 | Ready-to-load CSV: hourly 2025 demand, day-ahead forecast, net generation, interchange and generation by fuel (coal, gas, nuclear, hydro, solar, wind, battery and more) for CAISO, ERCOT, PJM, MISO, NYISO, ISO-NE, SPP, BPA, Duke, Southern, TVA, FPL. Plus an annual summary file. One-line pandas loader in the README. |
 
@@ -151,6 +152,10 @@ Order inside each table: resources only in this track first, then ones shared wi
 | `lbnl-integrating-ai-dc` | [LBNL, Integrating AI Data Centers with the Power Grid (2026)](https://eta.lbl.gov/publications/integrating-ai-data-centers-power) | verified | paper | 2, 3 | Four flexibility mechanisms: temporal/geographic compute shifting, facility infrastructure flexibility, storage, onsite generation. |
 | `pge-redwood-microgrid` | [PG&E EPIC 3.11, Redwood Coast Airport Microgrid final report (2024)](https://www.pge.com/assets/pge/docs/about/corporate-responsibility-and-sustainability/pge-epic-project-3.11.pdf) | verified | report | 1, 2, 3 | Measured community microgrid: 2.3 MW / 8.8 MWh battery plus 2.2 MW PV; 51+ hours of resilience across 12 events; fixed limited interconnection avoided reconductoring. |
 | `emerald-phoenix-2025` | [Colangelo et al., Turning AI Data Centers into Grid-Interactive Assets (2025)](https://arxiv.org/abs/2507.00909) | preprint | paper | 3 | Field demo in Phoenix: software-only control cut an AI cluster's power by 25% for 3 hours during a grid peak event. |
+| `rpglab-edge-dc-workload-flex-hosting-2027` | [Fang, Wan, Srivastava, Li, Service-Aware Hosting Capacity Assessment of Edge Data Centers with Workload Flexibility (IEEE PES GEC 2027)](https://arxiv.org/abs/2610.17645) | preprint | paper | 2, 3 | Hosting capacity for edge data centers in distribution grids when workloads can shift, with service-level constraints on how much compute can move. |
+| `rpglab-grid-edge-flex-review-2025` | [Silva-Rodriguez, Zhao, Mo, Li, Grid-Edge Energy-Flexible Technologies: A Comparative Analysis Across Generators, Loads, and Energy Storage Systems (2025)](https://arxiv.org/abs/2508.14297) | preprint | paper | 3 | Review comparing flexibility from grid-edge generators, flexible loads and storage on response speed, duration and cost. |
+| `rpglab-dc-spatial-flex-opf-2026` | [Wan, Fang, Li, Grid Operational Benefit Analysis of Data Center Spatial Flexibility: Congestion Relief, Renewable Energy Curtailment Reduction, and Cost Saving (IEEE PES GM 2026)](https://arxiv.org/abs/2511.08759) | preprint | paper | 3 | Moves data center load between grid locations in an OPF and quantifies congestion relief, lower renewable curtailment and cost savings. |
+| `rpglab-dc-spatiotemporal-flex-scuc-2026` | [Wan, Li, Data Center Spatio-Temporal Load Flexibility in Security-Constrained Unit Commitment for Enhanced Grid Efficiency and Reliability (IEEE IAS 2026)](https://arxiv.org/abs/2605.18517) | preprint | paper | 3 | Puts data center load shifting in time and across sites into SCUC and measures cost and reliability gains for the grid operator. |
 
 ### F. Programs, rules and standards
 

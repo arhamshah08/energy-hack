@@ -105,7 +105,7 @@ OSS_GROUPS = [
         "eshan-capacity-expansion", "eshan-grid-operator-game", "eshan-battery-locator", "eshan-battery-revenue-index",
         "eshan-dart-monitor", "eshan-true-demand", "eshan-power-plant-census", "eshan-ca-clean-energy-dashboard"]),
     ("Power flow and grid simulation", ["pandapower", "matpower", "powermodels", "opendssdirect", "gridlab-d", "pypsa", "pypsa-usa",
-                                        "microsoft-gridsfm", "pfdelta", "andes", "dc-emt-model", "openibr", "helics", "grid2op", "pglib-opf"]),
+                                        "microsoft-gridsfm", "pfdelta", "rpglab-resources", "rpglab-rt-sced", "andes", "dc-emt-model", "openibr", "helics", "grid2op", "pglib-opf"]),
     ("Planning, siting and capacity expansion", ["genx", "manta", "nrel-reopt", "nrel-sam", "nrel-rev", "evi-x-toolbox", "nepa-mcp"]),
     ("Data center and compute energy", ["sustaindc", "vessim", "kepler", "scaphandre", "powerapi", "carbon-aware-sdk", "energyplus", "coral-npu"]),
     ("Load management, storage and flexibility", ["flex-pse", "nrgise-open", "bess-flexible-dispatch", "citylearn", "nilmtk", "open-eac-alliance"]),

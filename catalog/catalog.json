@@ -1114,6 +1114,85 @@
   "summary": "Ready-to-load CSV: hourly 2025 demand, day-ahead forecast, net generation, interchange and generation by fuel (coal, gas, nuclear, hydro, solar, wind, battery and more) for CAISO, ERCOT, PJM, MISO, NYISO, ISO-NE, SPP, BPA, Duke, Southern, TVA, FPL. Plus an annual summary file. One-line pandas loader in the README."
  },
  {
+  "id": "rpglab-tx-123bt",
+  "name": "TX-123BT: synthetic Texas 123-bus 345 kV system with weather-dependent profiles (RPG Lab, University of Houston)",
+  "url": "https://rpglab.github.io/resources/TX-123BT/",
+  "kind": "dataset",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "data"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "CC BY 4.0",
+  "summary": "Synthetic Texas 345 kV backbone (123 buses) with hourly weather-dependent load, solar, wind and dynamic line rating profiles for 2017 to 2021, plus GIS and weather data. Download on Figshare (doi 10.6084/m9.figshare.22144616); SCUC sample code in github.com/rpglab/SCUC_Dynamic_Line_Rating."
+ },
+ {
+  "id": "rpglab-ev-load-data",
+  "name": "Multi-year residential Level-2 EV charging load dataset (RPG Lab, University of Houston)",
+  "url": "https://rpglab.github.io/resources/EV-load-data/",
+  "kind": "dataset",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "license": "CC BY 4.0",
+  "summary": "Two synthetic multi-year sets of home Level-2 EV charging derived from real utility data: start and end time, duration and energy per charging event, 1-hour load. Python and MATLAB loaders. Figshare doi 10.6084/m9.figshare.30601655."
+ },
+ {
+  "id": "openei",
+  "name": "OpenEI (Open Energy Information)",
+  "url": "https://openei.org/wiki/Main_Page",
+  "link_check": "blocks-bots",
+  "kind": "dataset",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "1-sites",
+   "3-load-management"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "summary": "DOE-backed open energy data wiki and repository: utility rates, building load profiles, resource data and submitted research datasets. The Utility Rate Database is listed separately (openei-urdb)."
+ },
+ {
+  "id": "uci-ml-repository",
+  "name": "UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/",
+  "kind": "dataset",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "3-load-management"
+  ],
+  "role": [
+   "data"
+  ],
+  "access": "open",
+  "summary": "General ML dataset archive with several energy sets, e.g. Individual Household Electric Power Consumption (1-minute data, one house, about 4 years) and appliance energy prediction. Small, clean sets for prototyping forecasting or disaggregation."
+ },
+ {
   "id": "lbnl-dc-energy-2025-update",
   "name": "LBNL, United States Data Center Energy Usage Report: 2025 Update",
   "url": "https://datacenters.lbl.gov/publications/united-states-data-center-energy-2025",
@@ -5153,6 +5232,241 @@
   "summary": "Announces DSX Boost (power-optimized operation), DSX Flex (demand matched to real-time grid conditions with AI agents from Emerald AI and Phaidra) and DSX Exchange. NVIDIA claims DSX Flex can help tap some of 100 GW of underused grid capacity (vendor claim)."
  },
  {
+  "id": "rpglab-ac-dc-screening-dc-hosting-2026",
+  "name": "Wan, Silva-Rodriguez, Kwon, Li, AC Assessment of DC Power Flow Screening for Data Center Hosting Capacity and Siting (2026)",
+  "url": "https://arxiv.org/abs/2611.19602",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "background",
+   "verifier"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "status": "preprint",
+  "summary": "Checks DC power flow hosting capacity screening for data center sites against AC power flow. Shows where the fast linear screen is safe to use for siting and where it misses limits."
+ },
+ {
+  "id": "rpglab-emt-dc-hosting-2026",
+  "name": "Jiang, Li, Assessing Data Center Hosting Capacity Considering Electromagnetic Transient Dynamics (2026)",
+  "url": "https://arxiv.org/abs/2611.15704",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "2-grid-capacity"
+  ],
+  "role": [
+   "background"
+  ],
+  "tag": [
+   "simulation",
+   "edge-ai"
+  ],
+  "status": "preprint",
+  "summary": "Adds electromagnetic transient (EMT) dynamics to data center hosting capacity assessment, beyond steady-state power flow limits."
+ },
+ {
+  "id": "rpglab-security-fidelity-dc-hosting-2027",
+  "name": "Wan et al., Impact of Security Modeling Fidelity on Hyperscale Data Center Hosting Capacity Assessment (IEEE PES GEC 2027)",
+  "url": "https://arxiv.org/abs/2610.18405",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "background"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "status": "preprint",
+  "summary": "Compares hosting capacity results for hyperscale data centers under different levels of security (contingency) modeling. Shows how much the answer depends on the security model chosen."
+ },
+ {
+  "id": "rpglab-edge-dc-workload-flex-hosting-2027",
+  "name": "Fang, Wan, Srivastava, Li, Service-Aware Hosting Capacity Assessment of Edge Data Centers with Workload Flexibility (IEEE PES GEC 2027)",
+  "url": "https://arxiv.org/abs/2610.17645",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "2-grid-capacity",
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "background"
+  ],
+  "tag": [
+   "edge-ai",
+   "coordination"
+  ],
+  "status": "preprint",
+  "summary": "Hosting capacity for edge data centers in distribution grids when workloads can shift, with service-level constraints on how much compute can move."
+ },
+ {
+  "id": "rpglab-edge-dc-distribution-hosting-2026",
+  "name": "Fang, Li, Hosting Capacity Assessment and Enhancement for Edge Data Centers in Active Distribution Networks (IEEE IAS 2026)",
+  "url": "https://arxiv.org/abs/2606.01407",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "background",
+   "verifier"
+  ],
+  "tag": [
+   "simulation",
+   "edge-ai"
+  ],
+  "status": "preprint",
+  "summary": "Method to assess and raise how much edge data center load a distribution network with DERs can host. Accepted at IEEE IAS Annual Meeting, Oct 2026."
+ },
+ {
+  "id": "rpglab-aidc-interconnection-capacity-2026",
+  "name": "Butt, Fatima, Li, Minimizing Grid Interconnection Capacity Requirements for AI Data Centers: A Developer-Side Planning Framework with Onsite Resources and Workload Flexibility (2026)",
+  "url": "https://arxiv.org/abs/2608.29359",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "2-grid-capacity",
+   "3-load-management"
+  ],
+  "role": [
+   "background",
+   "proposer"
+  ],
+  "tag": [
+   "edge-ai",
+   "coordination"
+  ],
+  "status": "preprint",
+  "summary": "Developer-side planning model that sizes onsite generation, storage and workload flexibility to cut the grid interconnection capacity an AI data center must request."
+ },
+ {
+  "id": "rpglab-dc-gtep-uc-2027",
+  "name": "Wan, Li, Kwon, Impact of Data Center Load on Co-Optimized Generation and Transmission Expansion Planning with Embedded Unit Commitment (IEEE TPEC 2027)",
+  "url": "https://arxiv.org/abs/2610.18385",
+  "kind": "paper",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "1-sites",
+   "2-grid-capacity"
+  ],
+  "role": [
+   "background"
+  ],
+  "status": "preprint",
+  "summary": "Adds data center load to a joint generation and transmission expansion model with unit commitment inside, showing how data center growth changes what gets built."
+ },
+ {
+  "id": "rpglab-dc-spatiotemporal-flex-scuc-2026",
+  "name": "Wan, Li, Data Center Spatio-Temporal Load Flexibility in Security-Constrained Unit Commitment for Enhanced Grid Efficiency and Reliability (IEEE IAS 2026)",
+  "url": "https://arxiv.org/abs/2605.18517",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "background",
+   "verifier"
+  ],
+  "tag": [
+   "coordination",
+   "simulation"
+  ],
+  "status": "preprint",
+  "summary": "Puts data center load shifting in time and across sites into SCUC and measures cost and reliability gains for the grid operator."
+ },
+ {
+  "id": "rpglab-dc-spatial-flex-opf-2026",
+  "name": "Wan, Fang, Li, Grid Operational Benefit Analysis of Data Center Spatial Flexibility: Congestion Relief, Renewable Energy Curtailment Reduction, and Cost Saving (IEEE PES GM 2026)",
+  "url": "https://arxiv.org/abs/2511.08759",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "background"
+  ],
+  "tag": [
+   "coordination"
+  ],
+  "status": "preprint",
+  "summary": "Moves data center load between grid locations in an OPF and quantifies congestion relief, lower renewable curtailment and cost savings."
+ },
+ {
+  "id": "rpglab-grid-edge-flex-review-2025",
+  "name": "Silva-Rodriguez, Zhao, Mo, Li, Grid-Edge Energy-Flexible Technologies: A Comparative Analysis Across Generators, Loads, and Energy Storage Systems (2025)",
+  "url": "https://arxiv.org/abs/2508.14297",
+  "kind": "paper",
+  "domain": [
+   "edge-compute"
+  ],
+  "track": [
+   "3-load-management",
+   "4-aggregation"
+  ],
+  "role": [
+   "background"
+  ],
+  "tag": [
+   "coordination"
+  ],
+  "status": "preprint",
+  "summary": "Review comparing flexibility from grid-edge generators, flexible loads and storage on response speed, duration and cost."
+ },
+ {
+  "id": "wood-wollenberg-sheble-textbook",
+  "name": "Wood, Wollenberg, Sheblé, Power Generation, Operation, and Control (3rd ed., Wiley, 2013)",
+  "url": "https://www.wiley.com/en-us/Power+Generation%2C+Operation%2C+and+Control%2C+3rd+Edition-p-9780471790556",
+  "kind": "report",
+  "domain": [
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity",
+   "3-load-management"
+  ],
+  "role": [
+   "background"
+  ],
+  "status": "verified",
+  "summary": "Standard textbook on economic dispatch, unit commitment, power flow, OPF, security analysis and load forecasting. Background for any dispatch or capacity model. Paid book."
+ },
+ {
   "id": "epri-dcflex",
   "name": "EPRI DCFlex",
   "url": "https://dcflex.epri.com/",
@@ -7616,5 +7930,55 @@
   "access": "paid",
   "license": "Commercial, source code included",
   "summary": "Pre-certified IEEE 2030.5 client and server code sold under a perpetual license with source. Codibly is a SunSpec authorized test lab for IEEE 2030.5 and CSIP. Not open source."
+ },
+ {
+  "id": "rpglab-resources",
+  "name": "RPG Lab open-source code, data and course materials (University of Houston)",
+  "creator": "Renewable Power Grid (RPG) Lab, Xingpeng Li, University of Houston",
+  "url": "https://rpglab.github.io/resources/",
+  "kind": "tool",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity",
+   "3-load-management"
+  ],
+  "role": [
+   "verifier",
+   "data"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Mostly CC BY 4.0 (site-wide statement)",
+  "summary": "About 60 released items: Python/Pyomo, AMPL, MATLAB and Java code for DCOPF, AC power flow, SCUC, real-time SCED, GNN-based reduced OPF and SCUC, load and net-load forecasting, HVAC demand response and battery degradation. Also full course materials (ML for power systems, smart grid, power system operations). GitHub: github.com/rpglab."
+ },
+ {
+  "id": "rpglab-rt-sced",
+  "name": "RT-SCED: real-time security-constrained economic dispatch benchmark (RPG Lab)",
+  "creator": "Renewable Power Grid (RPG) Lab, University of Houston",
+  "url": "https://github.com/rpglab/RT-SCED",
+  "kind": "benchmark",
+  "domain": [
+   "edge-compute",
+   "grid-fusion"
+  ],
+  "track": [
+   "2-grid-capacity",
+   "3-load-management"
+  ],
+  "role": [
+   "verifier",
+   "metric"
+  ],
+  "tag": [
+   "simulation"
+  ],
+  "access": "open",
+  "license": "Not stated in repo listing",
+  "summary": "Python benchmark for real-time security-constrained economic dispatch, an OPF variant used by grid operators. Can score how a flexible load or new site changes dispatch cost and congestion."
  }
 ]

@@ -315,3 +315,124 @@
   tag: [edge-ai, coordination]
   status: verified
   summary: "Announces DSX Boost (power-optimized operation), DSX Flex (demand matched to real-time grid conditions with AI agents from Emerald AI and Phaidra) and DSX Exchange. NVIDIA claims DSX Flex can help tap some of 100 GW of underused grid capacity (vendor claim)."
+
+# ---------- Data center grid studies, RPG Lab, University of Houston (added 2026-12-15) ----------
+- id: rpglab-ac-dc-screening-dc-hosting-2026
+  name: "Wan, Silva-Rodriguez, Kwon, Li, AC Assessment of DC Power Flow Screening for Data Center Hosting Capacity and Siting (2026)"
+  url: "https://arxiv.org/abs/2611.19602"
+  kind: paper
+  domain: [edge-compute]
+  track: [1-sites, 2-grid-capacity]
+  role: [background, verifier]
+  tag: [simulation]
+  status: preprint
+  summary: "Checks DC power flow hosting capacity screening for data center sites against AC power flow. Shows where the fast linear screen is safe to use for siting and where it misses limits."
+
+- id: rpglab-emt-dc-hosting-2026
+  name: "Jiang, Li, Assessing Data Center Hosting Capacity Considering Electromagnetic Transient Dynamics (2026)"
+  url: "https://arxiv.org/abs/2611.15704"
+  kind: paper
+  domain: [edge-compute]
+  track: [2-grid-capacity]
+  role: [background]
+  tag: [simulation, edge-ai]
+  status: preprint
+  summary: "Adds electromagnetic transient (EMT) dynamics to data center hosting capacity assessment, beyond steady-state power flow limits."
+
+- id: rpglab-security-fidelity-dc-hosting-2027
+  name: "Wan et al., Impact of Security Modeling Fidelity on Hyperscale Data Center Hosting Capacity Assessment (IEEE PES GEC 2027)"
+  url: "https://arxiv.org/abs/2610.18405"
+  kind: paper
+  domain: [edge-compute]
+  track: [1-sites, 2-grid-capacity]
+  role: [background]
+  tag: [simulation]
+  status: preprint
+  summary: "Compares hosting capacity results for hyperscale data centers under different levels of security (contingency) modeling. Shows how much the answer depends on the security model chosen."
+
+- id: rpglab-edge-dc-workload-flex-hosting-2027
+  name: "Fang, Wan, Srivastava, Li, Service-Aware Hosting Capacity Assessment of Edge Data Centers with Workload Flexibility (IEEE PES GEC 2027)"
+  url: "https://arxiv.org/abs/2610.17645"
+  kind: paper
+  domain: [edge-compute]
+  track: [2-grid-capacity, 3-load-management, 4-aggregation]
+  role: [background]
+  tag: [edge-ai, coordination]
+  status: preprint
+  summary: "Hosting capacity for edge data centers in distribution grids when workloads can shift, with service-level constraints on how much compute can move."
+
+- id: rpglab-edge-dc-distribution-hosting-2026
+  name: "Fang, Li, Hosting Capacity Assessment and Enhancement for Edge Data Centers in Active Distribution Networks (IEEE IAS 2026)"
+  url: "https://arxiv.org/abs/2606.01407"
+  kind: paper
+  domain: [edge-compute]
+  track: [1-sites, 2-grid-capacity]
+  role: [background, verifier]
+  tag: [simulation, edge-ai]
+  status: preprint
+  summary: "Method to assess and raise how much edge data center load a distribution network with DERs can host. Accepted at IEEE IAS Annual Meeting, Oct 2026."
+
+- id: rpglab-aidc-interconnection-capacity-2026
+  name: "Butt, Fatima, Li, Minimizing Grid Interconnection Capacity Requirements for AI Data Centers: A Developer-Side Planning Framework with Onsite Resources and Workload Flexibility (2026)"
+  url: "https://arxiv.org/abs/2608.29359"
+  kind: paper
+  domain: [edge-compute]
+  track: [2-grid-capacity, 3-load-management]
+  role: [background, proposer]
+  tag: [edge-ai, coordination]
+  status: preprint
+  summary: "Developer-side planning model that sizes onsite generation, storage and workload flexibility to cut the grid interconnection capacity an AI data center must request."
+
+- id: rpglab-dc-gtep-uc-2027
+  name: "Wan, Li, Kwon, Impact of Data Center Load on Co-Optimized Generation and Transmission Expansion Planning with Embedded Unit Commitment (IEEE TPEC 2027)"
+  url: "https://arxiv.org/abs/2610.18385"
+  kind: paper
+  domain: [edge-compute, grid-fusion]
+  track: [1-sites, 2-grid-capacity]
+  role: [background]
+  status: preprint
+  summary: "Adds data center load to a joint generation and transmission expansion model with unit commitment inside, showing how data center growth changes what gets built."
+
+- id: rpglab-dc-spatiotemporal-flex-scuc-2026
+  name: "Wan, Li, Data Center Spatio-Temporal Load Flexibility in Security-Constrained Unit Commitment for Enhanced Grid Efficiency and Reliability (IEEE IAS 2026)"
+  url: "https://arxiv.org/abs/2605.18517"
+  kind: paper
+  domain: [edge-compute]
+  track: [3-load-management, 4-aggregation]
+  role: [background, verifier]
+  tag: [coordination, simulation]
+  status: preprint
+  summary: "Puts data center load shifting in time and across sites into SCUC and measures cost and reliability gains for the grid operator."
+
+- id: rpglab-dc-spatial-flex-opf-2026
+  name: "Wan, Fang, Li, Grid Operational Benefit Analysis of Data Center Spatial Flexibility: Congestion Relief, Renewable Energy Curtailment Reduction, and Cost Saving (IEEE PES GM 2026)"
+  url: "https://arxiv.org/abs/2511.08759"
+  kind: paper
+  domain: [edge-compute]
+  track: [3-load-management, 4-aggregation]
+  role: [background]
+  tag: [coordination]
+  status: preprint
+  summary: "Moves data center load between grid locations in an OPF and quantifies congestion relief, lower renewable curtailment and cost savings."
+
+- id: rpglab-grid-edge-flex-review-2025
+  name: "Silva-Rodriguez, Zhao, Mo, Li, Grid-Edge Energy-Flexible Technologies: A Comparative Analysis Across Generators, Loads, and Energy Storage Systems (2025)"
+  url: "https://arxiv.org/abs/2508.14297"
+  kind: paper
+  domain: [edge-compute]
+  track: [3-load-management, 4-aggregation]
+  role: [background]
+  tag: [coordination]
+  status: preprint
+  summary: "Review comparing flexibility from grid-edge generators, flexible loads and storage on response speed, duration and cost."
+
+# ---------- Textbooks ----------
+- id: wood-wollenberg-sheble-textbook
+  name: "Wood, Wollenberg, Sheblé, Power Generation, Operation, and Control (3rd ed., Wiley, 2013)"
+  url: "https://www.wiley.com/en-us/Power+Generation%2C+Operation%2C+and+Control%2C+3rd+Edition-p-9780471790556"
+  kind: report
+  domain: [grid-fusion]
+  track: [2-grid-capacity, 3-load-management]
+  role: [background]
+  status: verified
+  summary: "Standard textbook on economic dispatch, unit commitment, power flow, OPF, security analysis and load forecasting. Background for any dispatch or capacity model. Paid book."

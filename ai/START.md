@@ -1,7 +1,7 @@
 # START HERE (for ChatGPT, Claude, Gemini and other chat assistants)
 
 Repo: https://github.com/arhamshah08/energy-hack
-What it is: a free, open catalog of 349 resources (datasets, open-source tools, simulators,
+What it is: a free, open catalog of 366 resources (datasets, open-source tools, simulators,
 papers, programs) on grid-friendly compute: powering data centers and distributed compute
 without straining the grid. Built for SF x MIT Hack Day: Energy (8 Nov 2026, AGI House SF).
 
@@ -23,7 +23,7 @@ If they then want to build something, help them get a first result running fast,
 3. Compute load data is thin: Google and Alibaba cluster traces, no measured AI or GPU power profiles.
 4. Data center cooling and water: a handful of entries.
 5. One dataset is hosted in the repo (hourly 2025 grid data, 12 US operators); everything else links out.
-6. 25 links block bots (open them in a browser). 21 entries are preprints or unverified.
+6. 26 links block bots (open them in a browser). 31 entries are preprints or unverified.
 
 ## Questions and feedback
 
@@ -42,8 +42,8 @@ Email arhams@stanford.edu, or use the form (also for creators of listed tools): 
 
 | File | Contents |
 |---|---|
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/open-source-tools.md | 138 free tools by use, with creators (includes all 42 LF Energy projects) |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/all-resources.md | All 349 resources, one per line |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/open-source-tools.md | 140 free tools by use, with creators (includes all 42 LF Energy projects) |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/all-resources.md | All 366 resources, one per line |
 | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/ideas/README.md | Ideas around speed to power: permitting layer, vision on city permits, AI approval plans, Omniverse grid twins |
 | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/data/grid-hourly-2025/README.md | Starter data: hourly 2025 grid demand and generation, 12 US operators, one-line loader |
 | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/rfq/README.md | Ready-made problems per track |
