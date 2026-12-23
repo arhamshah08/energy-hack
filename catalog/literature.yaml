@@ -436,3 +436,26 @@
   role: [background]
   status: verified
   summary: "Standard textbook on economic dispatch, unit commitment, power flow, OPF, security analysis and load forecasting. Background for any dispatch or capacity model. Paid book."
+
+# ---------- Agentic AI and AI-designed solvers for grid optimization (added 2026-12-23) ----------
+- id: poweragent-roadmap-2025
+  name: "Zhang, Xie, PowerAgent: A Roadmap Towards Agentic Intelligence in Power Systems (IEEE Power and Energy Magazine, 2025)"
+  url: "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174918210.07854858/v1"
+  kind: paper
+  domain: [grid-fusion, rsi]
+  role: [background]
+  tag: [rsi]
+  status: preprint
+  summary: "Harvard roadmap for grid AI assistants built from foundation models, standard tool interfaces (MCP) and structured workflows for operations and planning. The design behind PowerMCP, PowerFM, PowerWF and PowerAgentBench. Harvard and ISO New England also run a joint PowerAgent project on agentic AI for transmission planning and security assessment; Phase 1 (multi-agent prototype that explains study results, finds root causes of violations and tests mitigations in industry simulators) wrapped up in Dec 2026."
+
+- id: gurobi-acopf-electric-breakthrough-2026
+  name: "Hijazi, Waechter, Electric Breakthrough: an order of magnitude speedup on AC optimal power flow (Gurobi blog, Dec 2026)"
+  creator: "Gurobi Optimization"
+  url: "https://www.gurobi.com/resources/blog/electric-breakthrough"
+  kind: report
+  domain: [edge-compute, grid-fusion, rsi]
+  track: [2-grid-capacity, 3-load-management]
+  role: [background, metric]
+  tag: [rsi]
+  status: unverified
+  summary: "Gurobi reports a new ACOPF algorithm, designed with help from frontier AI models, that is 24x faster (geometric mean; median 29x, range 2x to 436x) than Gurobi v14 across all 198 PGLib-OPF instances, converging to the same local optima. Vendor blog, not peer reviewed. Shows AI-assisted algorithm design on a core grid problem, and PGLib-OPF as the yardstick."
