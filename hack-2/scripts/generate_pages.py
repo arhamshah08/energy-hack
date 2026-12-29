@@ -23,6 +23,7 @@ CATS = [
     ("paper", "Papers"),
     ("people", "People and labs"),
     ("community", "Communities"),
+    ("competition", "Competitions"),
 ]
 
 

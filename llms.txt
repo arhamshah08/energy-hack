@@ -1,6 +1,6 @@
 # Energy hack resource packs
 
-> Two open catalogs. Hack 1: SF x MIT Hack Day Energy, grid-friendly compute, 374 resources. Hack 2: Frontier AI x Energy, open models, 471 entries.
+> Two open catalogs. Hack 1: SF x MIT Hack Day Energy, grid-friendly compute, 374 resources. Hack 2: Frontier AI x Energy, open models, 1179 entries.
 
 ## Questions
 - Email arhams@stanford.edu

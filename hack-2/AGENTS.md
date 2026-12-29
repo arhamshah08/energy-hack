@@ -28,3 +28,8 @@ Hack 2 is a credited catalog of open-source tools and open models for Frontier A
 | `track-3-self-driving-grid/README.md` | Grid2Op, RL, flexibility, protocols, forecasting |
 | `open-models/README.md` | Grid foundation models and time-series foundation models |
 | `CREDITS.md` | Sources mined for this catalog |
+
+| `competitions.md` | Contests, prizes, and hackathons |
+| `problem-statements.md` | 24-hour problem library |
+| `talks-and-posts.md` | Public posts and talks |
+| `who-built-what.md` | Builder index |

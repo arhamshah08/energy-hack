@@ -27,6 +27,21 @@ The first Hack 2 entries came from the Frontier AI x Energy landscape page suppl
 | L2RPN, Grid2Op, AI4REALNET, CityLearn, EPRI UC challenge, ARPA-E GO Competition | Competition environments and public results |
 | Climate Change AI, IEEE PES, ML.ENERGY, MLCommons, Green Software Foundation | Communities and benchmarks |
 
+## Pass 2 sources
+
+| Source | What we took |
+|---|---|
+| GitHub topic and search APIs | Repos tagged power-systems, OPF, unit commitment, smart grid, demand response, forecasting, quantization, LLM inference, carbon-aware computing, and related queries |
+| GitHub org listings | National labs, LF Energy projects, university and model orgs |
+| Hugging Face model and dataset search | Energy, load, solar, wind, grid, and time-series models and datasets |
+| arXiv API | eess.SY and cs.LG papers on power, grid, forecasting, and efficient inference |
+| Semantic Scholar | Attempted; the public API rate-limited this pass |
+| Papers with Code | Attempted; the public API and search pages did not return usable JSON in this environment |
+| Zenodo and OpenEI | Dataset records |
+| AWS Open Data Registry | NSRDB, WIND Toolkit, and related energy datasets |
+| Parallel search CSVs | 144 public LinkedIn and X posts and 156 linked resources |
+| Competition pages | L2RPN editions, ARPA-E GO, GEFCom, CityLearn, EPRI UC, GridFM, Kaggle ASHRAE, DOE prizes |
+
 ## Method notes
 
 - Read-only research. No stars, forks, comments, or issues on other repositories.

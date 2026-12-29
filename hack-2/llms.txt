@@ -15,3 +15,7 @@ Agents: read AGENTS.md, then catalog.json. Humans: start at README.md.
 - [Track 2](track-2-intelligence-per-joule/README.md)
 - [Track 3](track-3-self-driving-grid/README.md)
 - [Open models](open-models/README.md)
+- [competitions](competitions.md)
+- [problem statements](problem-statements.md)
+- [talks and posts](talks-and-posts.md)
+- [who built what](who-built-what.md)
