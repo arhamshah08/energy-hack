@@ -142,7 +142,7 @@ inject("tools/README.md", f"_{uniq} tools. Generated from the catalog by `script
        + "".join(oss[:7]) + lfe_md + "\n" + "".join(oss[7:]))
 
 # ---------- Chat-ready compact files (ai/) ----------
-RAW = "https://raw.githubusercontent.com/arhamshah08/energy-hack/main/"
+RAW = "https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/"
 TRACK_TITLES = {"1-sites": "Track 1: Identify suitable sites", "2-grid-capacity": "Track 2: Assess grid capacity at the edge",
                 "3-load-management": "Track 3: Manage loads", "4-aggregation": "Track 4: Aggregate distributed compute"}
 TYPE_ORDER = [("Data and datasets", ("dataset",)), ("APIs", ("api",)), ("Simulators and benchmarks", ("simulator", "benchmark")),

@@ -1,0 +1,17 @@
+# Hack 2: Frontier AI x Energy, open models
+
+> Credited catalog of open-source tools and open models for three hack tracks: algorithms that write better grid algorithms, intelligence per joule, and the self-driving grid. Plus open energy and time-series foundation models.
+
+Agents: read AGENTS.md, then catalog.json. Humans: start at README.md.
+
+## Questions
+- Email arhams@stanford.edu
+
+## Core
+- [README](README.md)
+- [catalog.json](catalog.json)
+- [CREDITS](CREDITS.md)
+- [Track 1](track-1-grid-algorithms/README.md)
+- [Track 2](track-2-intelligence-per-joule/README.md)
+- [Track 3](track-3-self-driving-grid/README.md)
+- [Open models](open-models/README.md)

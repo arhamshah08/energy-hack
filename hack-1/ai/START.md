@@ -33,25 +33,25 @@ Email arhams@stanford.edu, or use the form (also for creators of listed tools): 
 
 | Track | Question | File |
 |---|---|---|
-| 1 Identify suitable sites | Where can distributed compute get power in months, not years? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/track-1-sites.md |
-| 2 Assess grid capacity at the edge | How much power is there, and how soon? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/track-2-grid-capacity.md |
-| 3 Manage loads | How can compute flex without breaking service? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/track-3-load-management.md |
-| 4 Aggregate distributed compute | How do many sites act as one grid resource? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/track-4-aggregation.md |
+| 1 Identify suitable sites | Where can distributed compute get power in months, not years? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/track-1-sites.md |
+| 2 Assess grid capacity at the edge | How much power is there, and how soon? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/track-2-grid-capacity.md |
+| 3 Manage loads | How can compute flex without breaking service? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/track-3-load-management.md |
+| 4 Aggregate distributed compute | How do many sites act as one grid resource? | https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/track-4-aggregation.md |
 
 ## Other files
 
 | File | Contents |
 |---|---|
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/open-source-tools.md | 140 free tools by use, with creators (includes all 42 LF Energy projects) |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/all-resources.md | All 374 resources, one per line |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/ideas/README.md | Ideas around speed to power: permitting layer, vision on city permits, AI approval plans, Omniverse grid twins |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/data/grid-hourly-2025/README.md | Starter data: hourly 2025 grid demand and generation, 12 US operators, one-line loader |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/rfq/README.md | Ready-made problems per track |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/theme/README.md | Grid-friendly compute and 19 example angles |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/concepts/load-flow.md | Load flow explained |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/concepts/grid-forming-microgrids.md | Grid-forming inverters and microgrid control |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/guides/concepts/ev-smart-charging-v2g.md | EV smart charging and vehicle-to-grid |
-| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/catalog/catalog.json | Machine-readable catalog |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/open-source-tools.md | 140 free tools by use, with creators (includes all 42 LF Energy projects) |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/all-resources.md | All 374 resources, one per line |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/guides/ideas/README.md | Ideas around speed to power: permitting layer, vision on city permits, AI approval plans, Omniverse grid twins |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/data/grid-hourly-2025/README.md | Starter data: hourly 2025 grid demand and generation, 12 US operators, one-line loader |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/guides/rfq/README.md | Ready-made problems per track |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/guides/theme/README.md | Grid-friendly compute and 19 example angles |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/guides/concepts/load-flow.md | Load flow explained |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/guides/concepts/grid-forming-microgrids.md | Grid-forming inverters and microgrid control |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/guides/concepts/ev-smart-charging-v2g.md | EV smart charging and vehicle-to-grid |
+| https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/catalog/catalog.json | Machine-readable catalog |
 
 ## Featured (no install)
 

@@ -1,0 +1,31 @@
+# Energy hack: grid-friendly compute resources
+
+> Free, open catalog for anyone working on grid-friendly compute: powering data centers and distributed compute without straining the grid. Any angle fits (examples: simulation, RSI, coordination, edge AI, forecasting, storage, cooling, markets, reliability). Four tracks: 1 identify suitable sites, 2 assess grid capacity at the edge, 3 manage loads, 4 aggregate distributed compute. First made for SF x MIT Hack Day: Energy (AGI House SF, 8 Nov 2026).
+
+Chat assistants: start with https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/START.md and follow it. Coding agents: read AGENTS.md. Whole repo in one file: llms-full.txt (large).
+
+## Questions and feedback
+- Email arhams@stanford.edu, or the [feedback form](https://forms.gle/k1pnQ4dtvfcGkuGK6) (also for creators of listed tools)
+
+## Core
+- [AGENTS.md](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/AGENTS.md): rules and routing
+- [Full repo in one file](https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/llms-full.txt)
+- [Theme](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/theme/README.md): grid-friendly compute and example angles
+- [Ideas](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/ideas/README.md): speed to power, permitting layer, vision on city permits, AI approval plans, Omniverse grid twins
+- [Starter data](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/data/grid-hourly-2025/README.md): hourly 2025 grid demand and generation, 12 US operators
+- [RFQs](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/rfq/README.md): ready-made problems per track
+- [Playbook](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/playbook/README.md): build plan, presenting a result, prompts
+- [Open-source tools](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/tools/README.md): grouped by use, with creators and licenses
+- [Concepts](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/concepts/README.md): load flow, grid-forming microgrids, EV charging and V2G
+- [Prompts](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/playbook/prompts.md)
+
+## Tracks
+- [Track 1 Sites](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/tracks/1-sites/README.md)
+- [Track 2 Grid capacity](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/tracks/2-grid-capacity/README.md)
+- [Track 3 Load management](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/tracks/3-load-management/README.md)
+- [Track 4 Aggregation](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/tracks/4-aggregation/README.md)
+
+## Data
+- [catalog.json](https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/catalog/catalog.json): all resources
+- [Schema](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/catalog/SCHEMA.md)
+- [Reference](https://github.com/arhamshah08/energy-hack/blob/main/hack-1/guides/reference/README.md): glossary, data setup, materials, fusion

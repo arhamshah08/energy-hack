@@ -3,7 +3,7 @@
 # Prompts
 
 Copy, paste, fill the brackets. Coding agents: run inside the cloned repo. Chat agents (ChatGPT,
-Claude, Gemini in a browser): first paste `https://raw.githubusercontent.com/arhamshah08/energy-hack/main/ai/START.md` and say your interest.
+Claude, Gemini in a browser): first paste `https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/ai/START.md` and say your interest.
 
 ## Explore the tracks
 
