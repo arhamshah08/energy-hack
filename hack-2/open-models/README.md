@@ -1,10 +1,62 @@
 # Open energy foundation models and open time-series models
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This section lists models you can download and run. A first useful task is a load forecast: given recent hourly demand, guess the next 24 hours.
+>
+> Start with Chronos-2 on CPU. Then compare that forecast with a simple "same hour yesterday" guess. Read the license on every model card before you reuse weights.
+>
+> New words: foundation model, zero-shot, Chronos, TimesFM, Moirai, OPFData. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This cross-cutting section collects open grid foundation models, open time-series models, the datasets used to train them, and the communities around them. Examples include OpenGridFM, DeepMind OPFData, Microsoft GridSFM, Chronos, TimesFM, and Moirai.
 
 Credit: every model, dataset, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [Chronos](https://github.com/amazon-science/chronos-forecasting), credited to Amazon Science. The current package install is `pip install "chronos-forecasting>=3.0"` from the [Chronos README](https://github.com/amazon-science/chronos-forecasting). Pandas is required for `predict_df` (`pip install 'pandas[pyarrow]'` on the package page). Load Chronos-2 with `BaseChronosPipeline.from_pretrained("amazon/chronos-2")`. The [Chronos-2 quickstart](https://amazon-science.github.io/chronos-forecasting/latest/chronos-2/quickstart/) says CPU works with `device_map="cpu"`. The catalog model card is [amazon/chronos-2](https://huggingface.co/amazon/chronos-2).
+
+You need Python 3.10 or newer, a laptop CPU, and internet for the first weight download. A GPU is faster and optional. Run from the **repo root** so the Hack 1 starter CSV path works. That file is public-domain EIA-930 data cleaned in [hack-1/data/grid-hourly-2025](../../hack-1/data/grid-hourly-2025/README.md).
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install "chronos-forecasting>=3.0"
+pip install "pandas[pyarrow]"
+python3 - <<'PY'
+import pandas as pd
+from chronos import BaseChronosPipeline
+
+pipeline = BaseChronosPipeline.from_pretrained("amazon/chronos-2", device_map="cpu")
+
+df = pd.read_csv(
+    "hack-1/data/grid-hourly-2025/us_grid_hourly_2025.csv",
+    parse_dates=["utc_time_end"],
+)
+ciso = df[df.ba == "CISO"].sort_values("utc_time_end").tail(24 * 14)
+context_df = pd.DataFrame({
+    "item_id": "CISO",
+    "timestamp": ciso["utc_time_end"].dt.tz_localize(None),
+    "target": ciso["demand_mw"].astype(float),
+})
+pred_df = pipeline.predict_df(
+    context_df,
+    prediction_length=24,
+    quantile_levels=[0.1, 0.5, 0.9],
+)
+print("forecast rows:", len(pred_df))
+print(pred_df[["timestamp", "0.1", "0.5", "0.9"]].head())
+print("median forecast mean MW:", round(float(pred_df["0.5"].mean()), 1))
+PY
+```
+
+On Windows, activate with `.venv\Scripts\activate`.
+
+You should see 24 forecast rows for California ISO (CISO) demand, with 0.1, 0.5, and 0.9 quantiles. The first download of Chronos-2 is about 120 million parameters. Write down the median forecast. A later baseline is a seasonal naive guess: the demand from the same hour one day earlier.
+
+The Chronos README now also documents Chronos-3. This first baseline stays on Chronos-2 because that model card is already in this catalog and runs on CPU.
 
 ## How to learn it
 
@@ -27,6 +79,8 @@ Credit: every model, dataset, and paper below belongs to the named authors and o
 ## Cross-references
 
 Solver and RL tooling that consumes these models lives in Tracks 1 and 3. Efficient local LLM weights for Track 2 are listed on the Track 2 page.
+
+The tables below list every catalog row for this section. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 
 _119 catalog entries in this section._
 

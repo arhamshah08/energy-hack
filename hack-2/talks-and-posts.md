@@ -1,6 +1,6 @@
 # Talks and posts
 
-[Hack 2 home](README.md) · [Catalog](catalog.json)
+[Start here](START-HERE.md) · [Hack 2 home](README.md) · [Catalog](catalog.json)
 
 Public LinkedIn and X posts found through search, without logging in. Each row credits the author and links the post. These posts are pointers, not endorsements.
 

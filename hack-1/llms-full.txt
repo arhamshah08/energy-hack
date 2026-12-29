@@ -39,7 +39,7 @@ Source: https://github.com/arhamshah08/energy-hack. Read the AGENTS section firs
 
 Hack 1 is the original resource pack for **SF x MIT Hack Day: Energy** (8 Nov 2026, AGI House SF).
 It is a free, open catalog for anyone working on **grid-friendly compute**: powering data centers and
-distributed compute without straining the grid. Four tracks, ready-made problems, 300+ datasets,
+distributed compute without straining the grid. Four tracks, ready-made problems, 86 datasets,
 open-source tools, simulators, papers and programs, readable by you or your AI agent.
 Event page: [SF x MIT Hack Day: Energy](guides/event/README.md).
 Repo index: [Hack 1 and Hack 2](../README.md).
@@ -101,11 +101,11 @@ reliability, markets, carbon, permitting speed, community impact, and more.
 | Folder | Contents |
 |---|---|
 | [`tracks/`](tracks) | One page per track, with all its resources |
-| [`tools/`](tools/README.md) | 110+ free open-source tools, grouped by use |
+| [`tools/`](tools/README.md) | 140 free open-source tools, grouped by use |
 | [`data/`](data/README.md) | Starter datasets, ready to load |
 | [`guides/`](guides/README.md) | Ideas, ready-made problems, concepts, glossary |
 | [`ai/`](ai/START.md) | Chat-ready files for ChatGPT, Claude or Gemini |
-| [`catalog/`](catalog/SCHEMA.md) | All 330+ resources as YAML and JSON |
+| [`catalog/`](catalog/SCHEMA.md) | All 374 resources as YAML and JSON |
 | [`scripts/`](scripts) | Search and build |
 
 ## Questions and feedback

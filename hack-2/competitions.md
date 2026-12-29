@@ -1,10 +1,10 @@
 # Competitions, challenges, prizes, and hackathons
 
-[Hack 2 home](README.md) · [Catalog](catalog.json) · [Problem statements](problem-statements.md)
+[Start here](START-HERE.md) · [Hack 2 home](README.md) · [Catalog](catalog.json) · [Problem statements](problem-statements.md)
 
 AI and energy contests since about 2015. Credit belongs to the named organizers. Winning-solution repos are listed when they are public.
 
-_32 contests._
+_32 unique contests on this page. The catalog has 33 competition rows because CityLearn Challenge is listed twice with the same AIcrowd URL. Both catalog rows stay. This page lists that contest once._
 
 | Name | Organizer | Years | Problem | Data or simulator | Metric | Winners and public code | Link |
 |---|---|---|---|---|---|---|---|

@@ -2,12 +2,15 @@
 
 > Credited catalog of open-source tools and open models for three hack tracks: algorithms that write better grid algorithms, intelligence per joule, and the self-driving grid. Plus open energy and time-series foundation models.
 
-Agents: read AGENTS.md, then catalog.json. Humans: start at README.md.
+Agents: read AGENTS.md, then catalog.json. Humans: start at START-HERE.md.
 
 ## Questions
 - Email arhams@stanford.edu
 
 ## Core
+- [START HERE](START-HERE.md)
+- [FAQ](FAQ.md)
+- [Glossary](GLOSSARY.md)
 - [README](README.md)
 - [catalog.json](catalog.json)
 - [CREDITS](CREDITS.md)

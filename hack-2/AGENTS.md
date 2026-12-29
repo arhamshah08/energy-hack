@@ -6,9 +6,10 @@ Hack 2 is a credited catalog of open-source tools and open models for Frontier A
 
 ## Start
 
-1. Ask which track the user wants. If unsure, show the three tracks plus open models.
-2. Read the matching `README.md` and, if needed, filter `catalog.json`.
-3. Reply with 3 to 5 credited resources, links, and what is missing.
+1. If the user is new, send them to `START-HERE.md`, then `FAQ.md` and `GLOSSARY.md`.
+2. Ask which track the user wants. If unsure, show the three tracks plus open models.
+3. Read the matching `README.md` and, if needed, filter `catalog.json`.
+4. Reply with 3 to 5 credited resources, links, and what is missing.
 
 ## Rules
 
@@ -22,6 +23,9 @@ Hack 2 is a credited catalog of open-source tools and open models for Frontier A
 
 | Path | Contents |
 |---|---|
+| `START-HERE.md` | Newcomer intro, track picker, first-hour checklist |
+| `FAQ.md` | Ten newcomer questions and answers |
+| `GLOSSARY.md` | Jargon in plain words |
 | `catalog.json` | All entries: track, category, name, url, author, license, stars, description |
 | `track-1-grid-algorithms/README.md` | Solvers, LLM algorithm design, OPF/UC benchmarks |
 | `track-2-intelligence-per-joule/README.md` | Energy measurement, quantization, efficient inference |

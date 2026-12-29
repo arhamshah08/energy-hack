@@ -1,10 +1,49 @@
 # Track 1: Algorithms That Write Better Grid Algorithms
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This track asks whether AI can write or speed up the math that plans the grid. You do not need a power-systems job. You do need Python.
+>
+> Start with the baseline below. Then read [AC-OPF in the FAQ](../FAQ.md) and the [glossary](../GLOSSARY.md). Skip the long paper tables until you have a number to beat.
+>
+> New words: OPF, AC-OPF, unit commitment, PGLib. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This track is about AI and LLM agents that write or improve grid solvers: power flow, AC-OPF, unit commitment, state estimation, and hosting capacity. It also covers learned or accelerated solvers and the public benchmarks used to score them.
 
 Credit: every tool, dataset, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [pandapower](https://github.com/e2nIEE/pandapower), credited to Fraunhofer IEE and the University of Kassel. Install from the official [getting started](https://www.pandapower.org/start/) page: `pip install pandapower[all]`. Power flow uses `pp.runpp`. AC optimal power flow uses `pp.runopp`, documented in [Optimization with PYPOWER](https://pandapower.readthedocs.io/en/stable/opf/pypower_run.html).
+
+You need Python 3.10 or newer and a laptop CPU. Run these commands from a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install pandapower[all]
+python3 - <<'PY'
+import pandapower as pp
+import pandapower.networks as pn
+
+net = pn.case14()
+pp.runpp(net)
+print("power flow converged:", bool(net.converged))
+print("max line loading %:", round(float(net.res_line.loading_percent.max()), 2))
+
+pp.runopp(net)
+print("AC-OPF cost:", round(float(net.res_cost), 2))
+print("OPF max line loading %:", round(float(net.res_line.loading_percent.max()), 2))
+PY
+```
+
+On Windows, activate with `.venv\Scripts\activate`.
+
+You should see `power flow converged: True` and an AC-OPF cost near `8081.53` on pandapower 3.5. The built-in IEEE 14-bus case is lightly loaded, so max line loading can be only a few percent. Write those numbers down. That is your baseline.
+
+A later step is to solve a public [PGLib-OPF](https://github.com/power-grid-lib/pglib-opf) case and log cost and runtime.
 
 ## How to learn it
 
@@ -27,6 +66,8 @@ Credit: every tool, dataset, and paper below belongs to the named authors and or
 ## Cross-references
 
 Grid simulators used as verifiers also appear in Track 3, including Grid2Op and LightSim2Grid. Open grid foundation models and OPF datasets are listed once under [open models](../open-models/README.md).
+
+The tables below list every catalog row for this track. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 
 _443 catalog entries in this section._
 

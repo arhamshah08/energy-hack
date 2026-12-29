@@ -1,10 +1,59 @@
 # Track 3: The Self-Driving Grid
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This track asks whether software can keep a simulated grid alive, step by step. You watch line loading. If a line stays overloaded, the episode ends.
+>
+> Start with the do-nothing baseline below. Then try one reconnect or topology rule. Reinforcement learning can wait until you have that survival number.
+>
+> New words: Grid2Op, L2RPN, topology, chronic, DER, VPP. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This track is about autonomous grid operations: RL and agents for dispatch, DER and VPP control, demand flexibility, grid simulators and gym environments, forecasting foundation models, digital twins, and protocols such as OpenADR, IEEE 2030.5, and OCPP.
 
 Credit: every tool, dataset, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [Grid2Op](https://github.com/Grid2op/grid2op), credited to RTE France and the Grid2Op contributors. Install from the official docs and README: `pip install grid2op` ([quickstart](https://grid2op.readthedocs.io/en/latest/quickstart.html)) or `pip3 install grid2op` ([GitHub README](https://github.com/Grid2op/grid2op)). The environment loop follows that quickstart. The first agent is `DoNothingAgent`, the do-nothing baseline named on this track's 24-hour path.
+
+You need Python 3.10 or newer, a laptop CPU, and internet for the first environment download. The sandbox data is about 294 MB and lands in `~/data_grid2op`.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install grid2op
+python3 - <<'PY'
+import grid2op
+from grid2op.Agent import DoNothingAgent
+
+env = grid2op.make("l2rpn_case14_sandbox")
+agent = DoNothingAgent(env.action_space)
+
+obs = env.reset()
+reward = env.reward_range[0]
+done = False
+steps = 0
+max_rho = 0.0
+while not done and steps < 50:
+    act = agent.act(obs, reward, done)
+    obs, reward, done, info = env.step(act)
+    steps += 1
+    max_rho = max(max_rho, float(obs.rho.max()))
+
+print("steps survived:", steps)
+print("episode finished:", bool(done))
+print("max line loading ratio:", round(max_rho, 3))
+env.close()
+PY
+```
+
+On Windows, activate with `.venv\Scripts\activate`.
+
+You should see 50 steps survived, `episode finished: False`, and a max line loading ratio below 1.0 on a quiet sandbox start. That survival count is the number a later agent must beat. `rho` is line loading as a fraction of the thermal limit. `1.0` means 100 percent.
+
+A later step is LightSim2Grid for speed, then a public agent from [l2rpn-baselines](https://github.com/Grid2op/l2rpn-baselines).
 
 ## How to learn it
 
@@ -27,6 +76,8 @@ Credit: every tool, dataset, and paper below belongs to the named authors and or
 ## Cross-references
 
 OPF and unit-commitment solvers used inside agents are listed in Track 1. Chronos, TimesFM, Moirai, and grid foundation models are listed once under [open models](../open-models/README.md).
+
+The tables below list every catalog row for this track. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 
 _303 catalog entries in this section._
 

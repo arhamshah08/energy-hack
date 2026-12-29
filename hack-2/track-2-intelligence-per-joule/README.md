@@ -1,10 +1,50 @@
 # Track 2: Intelligence per Joule
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This track asks how much useful AI work you get for each unit of energy. A laptop is enough for the first baseline.
+>
+> Start by measuring one small Python job. Then read IPJ and IPW in the [glossary](../GLOSSARY.md). Zeus and the Intelligence per Watt harness come after that first measurement.
+>
+> New words: joule, watt, inference, quantization, RAPL. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This track is about the energy efficiency of AI: measuring and minimizing energy per inference or training step, efficient open models, quantization, energy benchmarks, and data-center power and carbon tooling.
 
 Credit: every tool, model, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [CodeCarbon](https://github.com/mlco2/codecarbon), credited to the CodeCarbon / ML CO2 Initiative authors. Install and the context-manager example follow the official [quickstart](https://docs.codecarbon.io/latest/tutorials/first-tracking/): `pip install codecarbon`, then `EmissionsTracker` as a `with` block.
+
+You need Python 3.10 or newer and a laptop. A GPU is optional. CodeCarbon measures or estimates CPU, GPU, and RAM energy on the machine that runs the script.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install codecarbon
+python3 - <<'PY'
+from codecarbon import EmissionsTracker
+
+with EmissionsTracker(project_name="my-first-tracking") as tracker:
+    total = 0
+    for i in range(10_000_000):
+        total += i
+
+print(f"Computation result: {total}")
+print(f"Duration: {tracker.final_emissions_data.duration:.2f} seconds")
+print(f"Energy consumed: {tracker.final_emissions_data.energy_consumed:.6f} kWh")
+print(f"Energy consumed: {tracker.final_emissions_data.energy_consumed * 3.6e6:.1f} J")
+print(f"Total emissions: {tracker.final_emissions * 1000:.4f} g CO2eq")
+PY
+```
+
+On Windows, activate with `.venv\Scripts\activate`.
+
+You should see a duration, kilowatt-hours, joules, and grams of CO2. The joule number is your first energy baseline. CodeCarbon also writes `emissions.csv` in the working folder.
+
+After this, measure a small local model with [Zeus](https://ml.energy/zeus/getting_started/) (`pip install zeus`, then `python -m zeus.show_env`) or the [intelligence-per-watt](https://github.com/HazyResearch/intelligence-per-watt) harness. Those tools can need a GPU, RAPL permission, Python 3.13, or a Rust compiler. Read their docs before you install them.
 
 ## How to learn it
 
@@ -27,6 +67,8 @@ Credit: every tool, model, and paper below belongs to the named authors and orga
 ## Cross-references
 
 Open small LLMs are listed here as models. Time-series foundation models used for load forecasting are listed once under [open models](../open-models/README.md). Grid-side flexibility tools are in Track 3.
+
+The tables below list every catalog row for this track. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 
 _314 catalog entries in this section._
 

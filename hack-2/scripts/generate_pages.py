@@ -61,11 +61,50 @@ def table(rows, category):
 INTROS = {
     "track-1": """# Track 1: Algorithms That Write Better Grid Algorithms
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This track asks whether AI can write or speed up the math that plans the grid. You do not need a power-systems job. You do need Python.
+>
+> Start with the baseline below. Then read [AC-OPF in the FAQ](../FAQ.md) and the [glossary](../GLOSSARY.md). Skip the long paper tables until you have a number to beat.
+>
+> New words: OPF, AC-OPF, unit commitment, PGLib. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This track is about AI and LLM agents that write or improve grid solvers: power flow, AC-OPF, unit commitment, state estimation, and hosting capacity. It also covers learned or accelerated solvers and the public benchmarks used to score them.
 
 Credit: every tool, dataset, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [pandapower](https://github.com/e2nIEE/pandapower), credited to Fraunhofer IEE and the University of Kassel. Install from the official [getting started](https://www.pandapower.org/start/) page: `pip install pandapower[all]`. Power flow uses `pp.runpp`. AC optimal power flow uses `pp.runopp`, documented in [Optimization with PYPOWER](https://pandapower.readthedocs.io/en/stable/opf/pypower_run.html).
+
+You need Python 3.10 or newer and a laptop CPU. Run these commands from a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install pandapower[all]
+python3 - <<'PY'
+import pandapower as pp
+import pandapower.networks as pn
+
+net = pn.case14()
+pp.runpp(net)
+print("power flow converged:", bool(net.converged))
+print("max line loading %:", round(float(net.res_line.loading_percent.max()), 2))
+
+pp.runopp(net)
+print("AC-OPF cost:", round(float(net.res_cost), 2))
+print("OPF max line loading %:", round(float(net.res_line.loading_percent.max()), 2))
+PY
+```
+
+On Windows, activate with `.venv\\Scripts\\activate`.
+
+You should see `power flow converged: True` and an AC-OPF cost near `8081.53` on pandapower 3.5. The built-in IEEE 14-bus case is lightly loaded, so max line loading can be only a few percent. Write those numbers down. That is your baseline.
+
+A later step is to solve a public [PGLib-OPF](https://github.com/power-grid-lib/pglib-opf) case and log cost and runtime.
 
 ## How to learn it
 
@@ -88,14 +127,56 @@ Credit: every tool, dataset, and paper below belongs to the named authors and or
 ## Cross-references
 
 Grid simulators used as verifiers also appear in Track 3, including Grid2Op and LightSim2Grid. Open grid foundation models and OPF datasets are listed once under [open models](../open-models/README.md).
+
+The tables below list every catalog row for this track. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 """,
     "track-2": """# Track 2: Intelligence per Joule
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This track asks how much useful AI work you get for each unit of energy. A laptop is enough for the first baseline.
+>
+> Start by measuring one small Python job. Then read IPJ and IPW in the [glossary](../GLOSSARY.md). Zeus and the Intelligence per Watt harness come after that first measurement.
+>
+> New words: joule, watt, inference, quantization, RAPL. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This track is about the energy efficiency of AI: measuring and minimizing energy per inference or training step, efficient open models, quantization, energy benchmarks, and data-center power and carbon tooling.
 
 Credit: every tool, model, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [CodeCarbon](https://github.com/mlco2/codecarbon), credited to the CodeCarbon / ML CO2 Initiative authors. Install and the context-manager example follow the official [quickstart](https://docs.codecarbon.io/latest/tutorials/first-tracking/): `pip install codecarbon`, then `EmissionsTracker` as a `with` block.
+
+You need Python 3.10 or newer and a laptop. A GPU is optional. CodeCarbon measures or estimates CPU, GPU, and RAM energy on the machine that runs the script.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install codecarbon
+python3 - <<'PY'
+from codecarbon import EmissionsTracker
+
+with EmissionsTracker(project_name="my-first-tracking") as tracker:
+    total = 0
+    for i in range(10_000_000):
+        total += i
+
+print(f"Computation result: {total}")
+print(f"Duration: {tracker.final_emissions_data.duration:.2f} seconds")
+print(f"Energy consumed: {tracker.final_emissions_data.energy_consumed:.6f} kWh")
+print(f"Energy consumed: {tracker.final_emissions_data.energy_consumed * 3.6e6:.1f} J")
+print(f"Total emissions: {tracker.final_emissions * 1000:.4f} g CO2eq")
+PY
+```
+
+On Windows, activate with `.venv\\Scripts\\activate`.
+
+You should see a duration, kilowatt-hours, joules, and grams of CO2. The joule number is your first energy baseline. CodeCarbon also writes `emissions.csv` in the working folder.
+
+After this, measure a small local model with [Zeus](https://ml.energy/zeus/getting_started/) (`pip install zeus`, then `python -m zeus.show_env`) or the [intelligence-per-watt](https://github.com/HazyResearch/intelligence-per-watt) harness. Those tools can need a GPU, RAPL permission, Python 3.13, or a Rust compiler. Read their docs before you install them.
 
 ## How to learn it
 
@@ -118,14 +199,65 @@ Credit: every tool, model, and paper below belongs to the named authors and orga
 ## Cross-references
 
 Open small LLMs are listed here as models. Time-series foundation models used for load forecasting are listed once under [open models](../open-models/README.md). Grid-side flexibility tools are in Track 3.
+
+The tables below list every catalog row for this track. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 """,
     "track-3": """# Track 3: The Self-Driving Grid
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This track asks whether software can keep a simulated grid alive, step by step. You watch line loading. If a line stays overloaded, the episode ends.
+>
+> Start with the do-nothing baseline below. Then try one reconnect or topology rule. Reinforcement learning can wait until you have that survival number.
+>
+> New words: Grid2Op, L2RPN, topology, chronic, DER, VPP. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This track is about autonomous grid operations: RL and agents for dispatch, DER and VPP control, demand flexibility, grid simulators and gym environments, forecasting foundation models, digital twins, and protocols such as OpenADR, IEEE 2030.5, and OCPP.
 
 Credit: every tool, dataset, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [Grid2Op](https://github.com/Grid2op/grid2op), credited to RTE France and the Grid2Op contributors. Install from the official docs and README: `pip install grid2op` ([quickstart](https://grid2op.readthedocs.io/en/latest/quickstart.html)) or `pip3 install grid2op` ([GitHub README](https://github.com/Grid2op/grid2op)). The environment loop follows that quickstart. The first agent is `DoNothingAgent`, the do-nothing baseline named on this track's 24-hour path.
+
+You need Python 3.10 or newer, a laptop CPU, and internet for the first environment download. The sandbox data is about 294 MB and lands in `~/data_grid2op`.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install grid2op
+python3 - <<'PY'
+import grid2op
+from grid2op.Agent import DoNothingAgent
+
+env = grid2op.make("l2rpn_case14_sandbox")
+agent = DoNothingAgent(env.action_space)
+
+obs = env.reset()
+reward = env.reward_range[0]
+done = False
+steps = 0
+max_rho = 0.0
+while not done and steps < 50:
+    act = agent.act(obs, reward, done)
+    obs, reward, done, info = env.step(act)
+    steps += 1
+    max_rho = max(max_rho, float(obs.rho.max()))
+
+print("steps survived:", steps)
+print("episode finished:", bool(done))
+print("max line loading ratio:", round(max_rho, 3))
+env.close()
+PY
+```
+
+On Windows, activate with `.venv\\Scripts\\activate`.
+
+You should see 50 steps survived, `episode finished: False`, and a max line loading ratio below 1.0 on a quiet sandbox start. That survival count is the number a later agent must beat. `rho` is line loading as a fraction of the thermal limit. `1.0` means 100 percent.
+
+A later step is LightSim2Grid for speed, then a public agent from [l2rpn-baselines](https://github.com/Grid2op/l2rpn-baselines).
 
 ## How to learn it
 
@@ -148,14 +280,68 @@ Credit: every tool, dataset, and paper below belongs to the named authors and or
 ## Cross-references
 
 OPF and unit-commitment solvers used inside agents are listed in Track 1. Chronos, TimesFM, Moirai, and grid foundation models are listed once under [open models](../open-models/README.md).
+
+The tables below list every catalog row for this track. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 """,
     "open-models": """# Open energy foundation models and open time-series models
 
-[Hack 2 home](../README.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+[Start here](../START-HERE.md) · [Hack 2 home](../README.md) · [FAQ](../FAQ.md) · [Glossary](../GLOSSARY.md) · [Catalog](../catalog.json) · [Credits](../CREDITS.md)
+
+> **If you are new**
+>
+> This section lists models you can download and run. A first useful task is a load forecast: given recent hourly demand, guess the next 24 hours.
+>
+> Start with Chronos-2 on CPU. Then compare that forecast with a simple "same hour yesterday" guess. Read the license on every model card before you reuse weights.
+>
+> New words: foundation model, zero-shot, Chronos, TimesFM, Moirai, OPFData. Plain definitions are in [GLOSSARY.md](../GLOSSARY.md).
 
 This cross-cutting section collects open grid foundation models, open time-series models, the datasets used to train them, and the communities around them. Examples include OpenGridFM, DeepMind OPFData, Microsoft GridSFM, Chronos, TimesFM, and Moirai.
 
 Credit: every model, dataset, and paper below belongs to the named authors and organizations. This repo only catalogs them.
+
+## Your first runnable baseline
+
+Use [Chronos](https://github.com/amazon-science/chronos-forecasting), credited to Amazon Science. The current package install is `pip install "chronos-forecasting>=3.0"` from the [Chronos README](https://github.com/amazon-science/chronos-forecasting). Pandas is required for `predict_df` (`pip install 'pandas[pyarrow]'` on the package page). Load Chronos-2 with `BaseChronosPipeline.from_pretrained("amazon/chronos-2")`. The [Chronos-2 quickstart](https://amazon-science.github.io/chronos-forecasting/latest/chronos-2/quickstart/) says CPU works with `device_map="cpu"`. The catalog model card is [amazon/chronos-2](https://huggingface.co/amazon/chronos-2).
+
+You need Python 3.10 or newer, a laptop CPU, and internet for the first weight download. A GPU is faster and optional. Run from the **repo root** so the Hack 1 starter CSV path works. That file is public-domain EIA-930 data cleaned in [hack-1/data/grid-hourly-2025](../../hack-1/data/grid-hourly-2025/README.md).
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install "chronos-forecasting>=3.0"
+pip install "pandas[pyarrow]"
+python3 - <<'PY'
+import pandas as pd
+from chronos import BaseChronosPipeline
+
+pipeline = BaseChronosPipeline.from_pretrained("amazon/chronos-2", device_map="cpu")
+
+df = pd.read_csv(
+    "hack-1/data/grid-hourly-2025/us_grid_hourly_2025.csv",
+    parse_dates=["utc_time_end"],
+)
+ciso = df[df.ba == "CISO"].sort_values("utc_time_end").tail(24 * 14)
+context_df = pd.DataFrame({
+    "item_id": "CISO",
+    "timestamp": ciso["utc_time_end"].dt.tz_localize(None),
+    "target": ciso["demand_mw"].astype(float),
+})
+pred_df = pipeline.predict_df(
+    context_df,
+    prediction_length=24,
+    quantile_levels=[0.1, 0.5, 0.9],
+)
+print("forecast rows:", len(pred_df))
+print(pred_df[["timestamp", "0.1", "0.5", "0.9"]].head())
+print("median forecast mean MW:", round(float(pred_df["0.5"].mean()), 1))
+PY
+```
+
+On Windows, activate with `.venv\\Scripts\\activate`.
+
+You should see 24 forecast rows for California ISO (CISO) demand, with 0.1, 0.5, and 0.9 quantiles. The first download of Chronos-2 is about 120 million parameters. Write down the median forecast. A later baseline is a seasonal naive guess: the demand from the same hour one day earlier.
+
+The Chronos README now also documents Chronos-3. This first baseline stays on Chronos-2 because that model card is already in this catalog and runs on CPU.
 
 ## How to learn it
 
@@ -178,6 +364,8 @@ Credit: every model, dataset, and paper below belongs to the named authors and o
 ## Cross-references
 
 Solver and RL tooling that consumes these models lives in Tracks 1 and 3. Efficient local LLM weights for Track 2 are listed on the Track 2 page.
+
+The tables below list every catalog row for this section. Some paper titles came from broad search and sit outside this question. Skip a row if the title does not match.
 """,
 }
 

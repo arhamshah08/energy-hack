@@ -7,4 +7,4 @@
 
 ## Packs
 - [Hack 1](hack-1/README.md): [AGENTS.md](hack-1/AGENTS.md), [catalog.json](hack-1/catalog/catalog.json)
-- [Hack 2](hack-2/README.md): [AGENTS.md](hack-2/AGENTS.md), [catalog.json](hack-2/catalog.json)
+- [Hack 2](hack-2/README.md): [START HERE](hack-2/START-HERE.md), [AGENTS.md](hack-2/AGENTS.md), [catalog.json](hack-2/catalog.json)

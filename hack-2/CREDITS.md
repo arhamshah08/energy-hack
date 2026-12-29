@@ -1,5 +1,7 @@
 # Credits
 
+[Start here](START-HERE.md) · [Hack 2 home](README.md)
+
 This catalog lists other people's work. Names, licenses, and links belong to the cited authors and organizations.
 
 ## Landscape seed
