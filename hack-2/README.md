@@ -1,45 +1,41 @@
-# Hack 2: Frontier AI x Energy, open models
+# Hack 2: Frontier AI x Energy
 
-Open catalog of tools, models, datasets, papers, and contests for Frontier AI x Energy. This folder lists other people's work and credits the original authors.
-
-| | |
-|---|---|
-| Entries | 1,179 |
-| Competitions | 32 |
-| Problem statements | 20 |
-| Start | [START-HERE.md](START-HERE.md) |
+Prep guide for participants. Pick one track. The catalog is a reference.
 
 Repo index: [Hack 1 and Hack 2](../README.md). Questions: **arhams@stanford.edu**.
 
-## Tracks
+## Pick a track
 
-| Track | Name | What it asks | Entries | Start |
-|---|---|---|---|---|
-| 1 | Grid algorithms | Can AI write or speed up the math that plans the grid? | 443 | [track-1-grid-algorithms](track-1-grid-algorithms/README.md) |
-| 2 | Intelligence per joule | How much useful AI work do you get for each unit of energy? | 314 | [track-2-intelligence-per-joule](track-2-intelligence-per-joule/README.md) |
-| 3 | Self-driving grid | Can software operate a simulated grid safely in real time? | 303 | [track-3-self-driving-grid](track-3-self-driving-grid/README.md) |
-| Open models | Downloadable models | Which open grid and time-series models can you run today? | 119 | [open-models](open-models/README.md) |
+| Track | The case | Your goal | Open |
+|---|---|---|---|
+| 1. Grid algorithms | Operators need AC-OPF solves that stay feasible and finish on time. | Beat the locked baseline on PGLib-OPF cases. | [track-1-grid-algorithms](track-1-grid-algorithms/README.md) |
+| 2. Intelligence per joule | Model serving costs energy; useful answers per joule matter. | Maximize accuracy per joule on a fixed task set. | [track-2-intelligence-per-joule](track-2-intelligence-per-joule/README.md) |
+| 3. Self-driving grid | A simulated grid fails if lines stay overloaded. | Survive the most Grid2Op scenarios. | [track-3-self-driving-grid](track-3-self-driving-grid/README.md) |
 
-New here? Read [START-HERE.md](START-HERE.md), then run a [Track 2 baseline](track-2-intelligence-per-joule/README.md#your-first-runnable-baseline). Jargon: [GLOSSARY.md](GLOSSARY.md). Common questions: [FAQ.md](FAQ.md). Each track page has an "If you are new" box and a first runnable baseline.
+Shared toolbox: [open models](open-models/README.md) for downloadable forecasts and grid models.
 
-## More indexes
+This repo does not publish an official Hack 2 judging sheet. Each track page states a practice goal. Values that are not already in this repo are marked **proposed**.
 
-| Page | Contents |
+## How to prepare
+
+1. Read [START-HERE.md](START-HERE.md).
+2. Open one track page. Read the case and the goal.
+3. Run that track's first baseline and write down the number.
+4. Read the 3 to 5 must-read links on the track page.
+5. Pick one approach, then one row from [problem-statements.md](problem-statements.md).
+
+Jargon: [GLOSSARY.md](GLOSSARY.md). Common questions: [FAQ.md](FAQ.md).
+
+## References
+
+| Page | What it holds |
 |---|---|
-| [START-HERE.md](START-HERE.md) | Plain-language intro, track picker, first-hour checklist |
-| [FAQ.md](FAQ.md) | Ten newcomer questions with answers that link into the catalog |
-| [GLOSSARY.md](GLOSSARY.md) | Jargon in plain words, each with one beginner link |
-| [competitions.md](competitions.md) | Contests, prizes, and hackathons |
-| [problem-statements.md](problem-statements.md) | 24-hour problem library |
-| [talks-and-posts.md](talks-and-posts.md) | Public talks, posts, and lectures |
-| [who-built-what.md](who-built-what.md) | Builders grouped by lab, company, university, and independent authors |
-| [catalog.json](catalog.json) | Machine-readable catalog |
+| [catalog.json](catalog.json) | 1,179 credited entries |
+| [competitions.md](competitions.md) | 32 contests, prizes, and hackathons |
+| [talks-and-posts.md](talks-and-posts.md) | 144 public posts |
+| [who-built-what.md](who-built-what.md) | 52 builders |
+| [problem-statements.md](problem-statements.md) | 20 practice problems |
 | [CREDITS.md](CREDITS.md) | Sources mined |
+| Track tables | [Track 1](track-1-grid-algorithms/references.md), [Track 2](track-2-intelligence-per-joule/references.md), [Track 3](track-3-self-driving-grid/references.md), [open models](open-models/references.md) |
 
 Agents: read [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt).
-
-## How the catalog is organized
-
-Each track page has an "If you are new" box, a first runnable baseline, a learning path, a 24-hour build path, then tables for repos, models, datasets, papers, people, communities, and competitions. An entry is listed once on its primary track unless a competition row points at the same public page. Some paper titles came from broad search and sit outside the track question. Start with the baseline, then the learning path.
-
-Stars and licenses were fetched from GitHub or Hugging Face where the API returned them.

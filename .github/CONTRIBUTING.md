@@ -9,4 +9,4 @@ No GitHub account, or just want to flag something? Use the [feedback form](https
 4. Run `python3 hack-1/scripts/build.py` to refresh the track pages, `catalog/catalog.json` and `llms-full.txt`.
 5. Open a pull request.
 
-Hack 2 entries live in `hack-2/catalog.json`. After editing that file, run `python3 hack-2/scripts/validate.py` and `python3 hack-2/scripts/generate_pages.py`.
+Hack 2 entries live in `hack-2/catalog.json`. After editing that file, run `python3 hack-2/scripts/validate.py` and `python3 hack-2/scripts/generate_pages.py`. That script rewrites each track prep guide and its `references.md` catalog tables.
