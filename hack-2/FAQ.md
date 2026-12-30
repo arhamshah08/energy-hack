@@ -81,7 +81,9 @@ Each track page also has a prepare checklist and a short list of approaches that
 
 ## 7. How is a project judged?
 
-This repo does not publish an official Hack 2 judging sheet, prize list, or event date.
+This repo does not publish an official Hack 2 judging sheet, prize list, event date, or Devpost URL.
+
+Submit on Devpost (link **TBD**). The Devpost entry should link the GitHub repo, `results.json` from the benchmark harness, a demo video, and slides. See **How to submit** on [START-HERE.md](START-HERE.md).
 
 Each track page states a practice goal and metric. Values that are not already in this repo are marked **proposed**. You can also use the metric on the problem row you chose. Public contests keep their own metrics in [competitions.md](competitions.md). For example, L2RPN scores survival and operation on hidden Grid2Op scenarios. ML.ENERGY reports joules per token. AI Energy Score reports watt-hours per 1,000 queries.
 

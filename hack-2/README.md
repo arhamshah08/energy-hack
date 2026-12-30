@@ -16,6 +16,19 @@ Shared toolbox: [open models](open-models/README.md) for downloadable forecasts 
 
 This repo does not publish an official Hack 2 judging sheet. Each track page states a practice goal. Values that are not already in this repo are marked **proposed**.
 
+## How to submit
+
+Submit on Devpost. Link: **TBD**. Put everything else on that Devpost entry: GitHub repo, `results.json` from the benchmark harness, demo video, and slides. The benchmark harness and the `results.json` fields are **TBD**.
+
+1. Open the Devpost page (link **TBD**) and start a draft entry.
+2. Link the GitHub repo.
+3. Add `results.json` from the benchmark harness.
+4. Add a demo video and slides.
+5. Submit the draft by the checkpoint (time **TBD**).
+6. Submit the final Devpost entry at code freeze (time **TBD**).
+
+Event sequence, with no dates in this repo yet: draft submission by the checkpoint, final Devpost deadline at code freeze, benchmark runs on linked repos, expo judging, finalists, awards.
+
 ## How to prepare
 
 1. Read [START-HERE.md](START-HERE.md).

@@ -89,12 +89,32 @@ Beat the locked baseline on PGLib-OPF cases: keep every case feasible, then lowe
 
 | Item | Value |
 |---|---|
-| Deliverable | A script that solves the listed PGLib-OPF cases and writes cost, runtime, and feasibility for each case |
+| Deliverable | A Devpost entry that links the GitHub repo, `results.json` from the benchmark harness, a demo video, and slides. The repo holds the solver script and the case scores |
 | Metric | Feasibility first, then optimality gap and solve time versus the locked baseline |
 | First locked number | pandapower AC-OPF cost near `8081.53` on the built-in IEEE 14-bus case (pandapower 3.5) |
 | Later locked baseline | The same public PGLib-OPF cases solved with a classical solver such as HiGHS or Ipopt |
 
 This repo does not publish an official Hack 2 judging sheet. The deliverable and metric above come from [problem-statements.md](../problem-statements.md) (warm-start AC-OPF; PGLib cases) and the Track 1 build path. The exact held-out case list for a final score is **proposed**.
+
+## How to submit
+
+Submit on Devpost. Link: **TBD**. Put everything else on that Devpost entry: GitHub repo, `results.json` from the benchmark harness, demo video, and slides. The benchmark harness and the `results.json` fields are **TBD**.
+
+1. Open the Devpost page (link **TBD**) and start a draft entry.
+2. Link the GitHub repo.
+3. Add `results.json` from the benchmark harness.
+4. Add a demo video and slides.
+5. Submit the draft by the checkpoint (time **TBD**).
+6. Submit the final Devpost entry at code freeze (time **TBD**).
+
+Event sequence, with no dates in this repo yet:
+
+1. Draft submission by the checkpoint.
+2. Final Devpost deadline at code freeze.
+3. Benchmark runs on the linked repos.
+4. Expo judging.
+5. Finalists.
+6. Awards.
 
 ## Given to you
 
@@ -191,12 +211,32 @@ Maximize accuracy per joule on a fixed task set.
 
 | Item | Value |
 |---|---|
-| Deliverable | A short report with accuracy, joules per query, and accuracy per joule for the locked baseline and for your changed system, on the same task set |
+| Deliverable | A Devpost entry that links the GitHub repo, `results.json` from the benchmark harness, a demo video, and slides. The repo holds the measurement script and the accuracy and joule numbers |
 | Metric | Accuracy per joule (intelligence per joule). Also report raw accuracy so a cheap wrong system cannot win |
 | First locked number | Joules printed by the CodeCarbon baseline below |
 | Later locked baseline | The same task set on one stock open model, measured with Zeus or intelligence-per-watt |
 
 This repo does not publish an official Hack 2 judging sheet. The metric comes from [problem-statements.md](../problem-statements.md) (raise intelligence per joule; IPJ and accuracy). A 100-question MMLU or MATH slice is named there as a practice set. The official fixed task set is **proposed**.
+
+## How to submit
+
+Submit on Devpost. Link: **TBD**. Put everything else on that Devpost entry: GitHub repo, `results.json` from the benchmark harness, demo video, and slides. The benchmark harness and the `results.json` fields are **TBD**.
+
+1. Open the Devpost page (link **TBD**) and start a draft entry.
+2. Link the GitHub repo.
+3. Add `results.json` from the benchmark harness.
+4. Add a demo video and slides.
+5. Submit the draft by the checkpoint (time **TBD**).
+6. Submit the final Devpost entry at code freeze (time **TBD**).
+
+Event sequence, with no dates in this repo yet:
+
+1. Draft submission by the checkpoint.
+2. Final Devpost deadline at code freeze.
+3. Benchmark runs on the linked repos.
+4. Expo judging.
+5. Finalists.
+6. Awards.
 
 ## Given to you
 
@@ -294,12 +334,32 @@ Survive the most Grid2Op scenarios.
 
 | Item | Value |
 |---|---|
-| Deliverable | An agent script, a survival table versus DoNothing, and one replay of a scenario the baseline lost |
+| Deliverable | A Devpost entry that links the GitHub repo, `results.json` from the benchmark harness, a demo video, and slides. The repo holds the agent, the survival table, and one replay |
 | Metric | Number of scenarios survived. Also report steps survived and decision time |
 | First locked number | 50 steps survived on `l2rpn_case14_sandbox` with `DoNothingAgent` and a quiet start |
 | Later locked baseline | DoNothing, then a public agent from l2rpn-baselines, on the same public scenarios |
 
 This repo does not publish an official Hack 2 judging sheet. The metric comes from [problem-statements.md](../problem-statements.md) (keep a Grid2Op sandbox alive longer than DoNothing; survival steps) and from public L2RPN contests, which score survival on hidden scenarios. The official Hack 2 scenario list is **proposed**.
+
+## How to submit
+
+Submit on Devpost. Link: **TBD**. Put everything else on that Devpost entry: GitHub repo, `results.json` from the benchmark harness, demo video, and slides. The benchmark harness and the `results.json` fields are **TBD**.
+
+1. Open the Devpost page (link **TBD**) and start a draft entry.
+2. Link the GitHub repo.
+3. Add `results.json` from the benchmark harness.
+4. Add a demo video and slides.
+5. Submit the draft by the checkpoint (time **TBD**).
+6. Submit the final Devpost entry at code freeze (time **TBD**).
+
+Event sequence, with no dates in this repo yet:
+
+1. Draft submission by the checkpoint.
+2. Final Devpost deadline at code freeze.
+3. Benchmark runs on the linked repos.
+4. Expo judging.
+5. Finalists.
+6. Awards.
 
 ## Given to you
 

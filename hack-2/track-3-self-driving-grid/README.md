@@ -22,12 +22,32 @@ Survive the most Grid2Op scenarios.
 
 | Item | Value |
 |---|---|
-| Deliverable | An agent script, a survival table versus DoNothing, and one replay of a scenario the baseline lost |
+| Deliverable | A Devpost entry that links the GitHub repo, `results.json` from the benchmark harness, a demo video, and slides. The repo holds the agent, the survival table, and one replay |
 | Metric | Number of scenarios survived. Also report steps survived and decision time |
 | First locked number | 50 steps survived on `l2rpn_case14_sandbox` with `DoNothingAgent` and a quiet start |
 | Later locked baseline | DoNothing, then a public agent from l2rpn-baselines, on the same public scenarios |
 
 This repo does not publish an official Hack 2 judging sheet. The metric comes from [problem-statements.md](../problem-statements.md) (keep a Grid2Op sandbox alive longer than DoNothing; survival steps) and from public L2RPN contests, which score survival on hidden scenarios. The official Hack 2 scenario list is **proposed**.
+
+## How to submit
+
+Submit on Devpost. Link: **TBD**. Put everything else on that Devpost entry: GitHub repo, `results.json` from the benchmark harness, demo video, and slides. The benchmark harness and the `results.json` fields are **TBD**.
+
+1. Open the Devpost page (link **TBD**) and start a draft entry.
+2. Link the GitHub repo.
+3. Add `results.json` from the benchmark harness.
+4. Add a demo video and slides.
+5. Submit the draft by the checkpoint (time **TBD**).
+6. Submit the final Devpost entry at code freeze (time **TBD**).
+
+Event sequence, with no dates in this repo yet:
+
+1. Draft submission by the checkpoint.
+2. Final Devpost deadline at code freeze.
+3. Benchmark runs on the linked repos.
+4. Expo judging.
+5. Finalists.
+6. Awards.
 
 ## Given to you
 

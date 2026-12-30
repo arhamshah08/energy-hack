@@ -18,7 +18,7 @@ Questions and corrections: **arhams@stanford.edu**.
 
 Open models is a shared toolbox, not a fourth track: [open-models](open-models/README.md).
 
-This folder does not publish a Hack 2 date, venue, or official judging sheet. Each track page states a practice goal. Hidden final tests are marked **proposed**.
+This folder does not publish a Hack 2 date, venue, Devpost URL, or official judging sheet. Each track page states a practice goal. Hidden final tests are marked **proposed**.
 
 ## Which track fits which background
 
@@ -43,6 +43,26 @@ This folder does not publish a Hack 2 date, venue, or official judging sheet. Ea
 
 If a command fails, read the official docs linked next to that command. Then email arhams@stanford.edu with the error text.
 
+## How to submit
+
+Submit on Devpost. Link: **TBD**. Put everything else on that Devpost entry: GitHub repo, `results.json` from the benchmark harness, demo video, and slides. The benchmark harness and the `results.json` fields are **TBD**.
+
+1. Open the Devpost page (link **TBD**) and start a draft entry.
+2. Link the GitHub repo.
+3. Add `results.json` from the benchmark harness.
+4. Add a demo video and slides.
+5. Submit the draft by the checkpoint (time **TBD**).
+6. Submit the final Devpost entry at code freeze (time **TBD**).
+
+Event sequence, with no dates in this repo yet:
+
+1. Draft submission by the checkpoint.
+2. Final Devpost deadline at code freeze.
+3. Benchmark runs on the linked repos.
+4. Expo judging.
+5. Finalists.
+6. Awards.
+
 ## What you can ignore on day one
 
 - The long catalog tables. Open your track `references.md` only when you need a second tool.
@@ -55,6 +75,7 @@ If a command fails, read the official docs linked next to that command. Then ema
 | Need | Page |
 |---|---|
 | Track chooser | [README.md](README.md) |
+| How to submit | Devpost link **TBD**. See **How to submit** above |
 | Ten common questions | [FAQ.md](FAQ.md) |
 | Jargon in plain words | [GLOSSARY.md](GLOSSARY.md) |
 | Practice problems | [problem-statements.md](problem-statements.md) |
