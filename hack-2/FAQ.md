@@ -6,9 +6,9 @@ Ten questions a newcomer is likely to ask, ranked by how much they block a first
 
 ## 1. What is this repo, and where do I start?
 
-This repo holds two open catalogs. Hack 1 is grid-friendly compute. Hack 2 is Frontier AI x Energy.
+This repo holds two packs. Hack 1 is grid-friendly compute. Hack 2 is a prep guide for Frontier AI x Energy.
 
-If you are new to Hack 2, start at [START-HERE.md](START-HERE.md). Then open one track page and run its first baseline. [catalog.json](catalog.json) is a long machine-readable list for search and agents.
+If you are new to Hack 2, start at [START-HERE.md](START-HERE.md). Then open one track page, read the case and the goal, and run its first baseline. [catalog.json](catalog.json) is a long machine-readable list for search and agents.
 
 ## 2. Which track should I pick?
 
@@ -19,7 +19,7 @@ Pick by the work you already know how to do.
 | [Track 1](track-1-grid-algorithms/README.md) | Can an agent write a better grid solver? | [pandapower](https://github.com/e2nIEE/pandapower) |
 | [Track 2](track-2-intelligence-per-joule/README.md) | How much intelligence do you get per joule? | [CodeCarbon](https://github.com/mlco2/codecarbon) |
 | [Track 3](track-3-self-driving-grid/README.md) | Can software operate the grid safely in real time? | [Grid2Op](https://github.com/Grid2op/grid2op) |
-| [Open models](open-models/README.md) | Which open grid and time-series models can you download today? | [Chronos](https://github.com/amazon-science/chronos-forecasting) |
+| [Open models](open-models/README.md) | Shared toolbox: which open grid and time-series models can you download today? | [Chronos](https://github.com/amazon-science/chronos-forecasting) |
 
 A fuller match by background is on [START-HERE.md](START-HERE.md).
 
@@ -77,13 +77,15 @@ Use [problem-statements.md](problem-statements.md). Each row already names data,
 - Track 3: beat a Grid2Op do-nothing agent on the sandbox grid.
 - Open models: forecast one load series with Chronos-2 and compare with a seasonal naive guess.
 
-Each track page also has a 24-hour build path with hour blocks.
+Each track page also has a prepare checklist and a short list of approaches that have worked.
 
 ## 7. How is a project judged?
 
-This repo does not publish an official Hack 2 judging sheet, prize list, or event date.
+This repo does not publish an official Hack 2 judging sheet, prize list, event date, or Devpost URL.
 
-Use the metric on the problem row you chose. Public contests keep their own metrics in [competitions.md](competitions.md). For example, L2RPN scores survival and operation on hidden Grid2Op scenarios. ML.ENERGY reports joules per token. AI Energy Score reports watt-hours per 1,000 queries.
+Submit on Devpost (link **TBD**). The Devpost entry should link the GitHub repo, `results.json` from the benchmark harness, a demo video, and slides. See **How to submit** on [START-HERE.md](START-HERE.md).
+
+Each track page states a practice goal and metric. Values that are not already in this repo are marked **proposed**. You can also use the metric on the problem row you chose. Public contests keep their own metrics in [competitions.md](competitions.md). For example, L2RPN scores survival and operation on hidden Grid2Op scenarios. ML.ENERGY reports joules per token. AI Energy Score reports watt-hours per 1,000 queries.
 
 A clear demo shows:
 
@@ -97,9 +99,9 @@ A clear demo shows:
 Use this order:
 
 1. [START-HERE.md](START-HERE.md)
-2. One track page: learning path, first baseline, 24-hour path
+2. One track page: the case, the goal, the first baseline, the must-read list
 3. [problem-statements.md](problem-statements.md)
-4. Only then the tables, filtered by the tool you already ran
+4. Only then that track's `references.md` tables, filtered by the tool you already ran
 
 Counts in this pack:
 
@@ -117,7 +119,7 @@ The extra catalog row is a second CityLearn Challenge entry with the same AIcrow
 
 [catalog.json](catalog.json) is for search and agents. [who-built-what.md](who-built-what.md) groups builders. [talks-and-posts.md](talks-and-posts.md) is optional background.
 
-Some paper titles sit outside energy. They came from broad mining. Skip a row if the title does not match your track question. Use the first baseline and the learning path as the recommended starting point.
+Some paper titles sit outside energy. They came from broad mining. Skip a row if the title does not match your track question. Use the track case, the goal, and the first baseline as the recommended starting point.
 
 ## 9. What needs a GPU, API key, paid solver, or special license?
 
