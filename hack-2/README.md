@@ -1,19 +1,26 @@
 # Hack 2: Frontier AI x Energy, open models
 
-Open catalog for a 24-hour hack on frontier AI and energy. Three tracks plus a cross-cutting open-models section. Every entry is credited to its authors. This repo catalogs those tools. It does not claim them as its own.
+Open catalog of tools, models, datasets, papers, and contests for Frontier AI x Energy. This folder lists other people's work and credits the original authors.
 
-**New here?** Read [START-HERE.md](START-HERE.md) first. Then use [FAQ.md](FAQ.md) and [GLOSSARY.md](GLOSSARY.md). Each track page has an "If you are new" box and a first runnable baseline.
+| | |
+|---|---|
+| Entries | 1,179 |
+| Competitions | 32 |
+| Problem statements | 20 |
+| Start | [START-HERE.md](START-HERE.md) |
 
-Questions and corrections: **arhams@stanford.edu**.
+Repo index: [Hack 1 and Hack 2](../README.md). Questions: **arhams@stanford.edu**.
 
 ## Tracks
 
-| Track | Question | Entries | Start |
-|---|---|---|---|
-| 1 | Can an agent write a better grid solver? | 443 | [track-1-grid-algorithms](track-1-grid-algorithms/README.md) |
-| 2 | How much intelligence do you get per joule? | 314 | [track-2-intelligence-per-joule](track-2-intelligence-per-joule/README.md) |
-| 3 | Can software operate the grid safely in real time? | 303 | [track-3-self-driving-grid](track-3-self-driving-grid/README.md) |
-| Open models | Which open grid and time-series models can you download today? | 119 | [open-models](open-models/README.md) |
+| Track | Name | What it asks | Entries | Start |
+|---|---|---|---|---|
+| 1 | Grid algorithms | Can AI write or speed up the math that plans the grid? | 443 | [track-1-grid-algorithms](track-1-grid-algorithms/README.md) |
+| 2 | Intelligence per joule | How much useful AI work do you get for each unit of energy? | 314 | [track-2-intelligence-per-joule](track-2-intelligence-per-joule/README.md) |
+| 3 | Self-driving grid | Can software operate a simulated grid safely in real time? | 303 | [track-3-self-driving-grid](track-3-self-driving-grid/README.md) |
+| Open models | Downloadable models | Which open grid and time-series models can you run today? | 119 | [open-models](open-models/README.md) |
+
+New here? Read [START-HERE.md](START-HERE.md), then run a [Track 2 baseline](track-2-intelligence-per-joule/README.md#your-first-runnable-baseline). Jargon: [GLOSSARY.md](GLOSSARY.md). Common questions: [FAQ.md](FAQ.md). Each track page has an "If you are new" box and a first runnable baseline.
 
 ## More indexes
 
