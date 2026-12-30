@@ -14,7 +14,7 @@ for all of 2025. Cleaned from US EIA Form 930, ready to load in one line. Public
 
 ```python
 import pandas as pd
-url = "https://raw.githubusercontent.com/arhamshah08/energy-hack/main/data/grid-hourly-2025/us_grid_hourly_2025.csv"
+url = "https://raw.githubusercontent.com/arhamshah08/energy-hack/main/hack-1/data/grid-hourly-2025/us_grid_hourly_2025.csv"
 df = pd.read_csv(url, parse_dates=["utc_time_end"])
 ercot = df[df.ba == "ERCO"]                       # one operator
 ercot.plot(x="utc_time_end", y=["demand_mw", "solar_mw", "wind_mw"])

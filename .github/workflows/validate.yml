@@ -13,9 +13,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Catalog schema, ids and duplicates
+      - name: Hack 1 catalog schema, ids and duplicates
+        working-directory: hack-1
         run: python3 scripts/validate.py
-      - name: Search works
+      - name: Hack 1 search works
+        working-directory: hack-1
         run: python3 scripts/find.py --track 2 > /dev/null
-      - name: Track pages, catalog.json and llms-full.txt are up to date
+      - name: Hack 1 track pages, catalog.json and llms-full.txt are up to date
+        working-directory: hack-1
         run: python3 scripts/build.py && git diff --exit-code
+      - name: Hack 2 catalog exists and has required fields
+        run: python3 hack-2/scripts/validate.py
